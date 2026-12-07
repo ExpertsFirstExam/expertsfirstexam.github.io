@@ -70,7 +70,7 @@ svg{display:block}
 
 /* ---------- hero: a calm wheel of benchmark tiles ---------- */
 .hero{position:relative;height:clamp(640px,80vh,670px);overflow:hidden;background:radial-gradient(1100px 720px at 50% 42%,var(--glow) 0%,transparent 70%);user-select:none;-webkit-user-select:none;touch-action:pan-y;
-  --R:1150px;--t:84px;--lw:98px;--top:118px}
+  --R:1250px;--t:78px;--lw:92px;--top:118px}
 .ring{position:absolute;left:50%;top:calc(var(--top) + var(--R));width:0;height:0;transform:rotate(var(--rot,0deg));transition:transform 1s cubic-bezier(.22,.72,.2,1)}
 .ring.drag{transition:none}
 .arc{position:absolute;--Ra:var(--R);left:calc(var(--Ra) * -1);top:calc(var(--Ra) * -1);width:calc(var(--Ra) * 2);height:calc(var(--Ra) * 2);border-radius:50%;pointer-events:none;opacity:.55;
@@ -320,7 +320,7 @@ details.more-crit[open]{padding-bottom:16px}
 .nf{min-height:60vh;display:grid;place-items:center;text-align:center;padding:120px 20px 40px}
 
 /* ---------- responsive ---------- */
-@media (max-width:1100px){.hero{--R:1000px;--t:74px;--lw:86px}}
+@media (max-width:1100px){.hero{--R:1080px;--t:68px;--lw:80px}}
 @media (max-width:900px){
   .nav,.right .desk{display:none}
   .menu-btn{display:inline-flex}
@@ -467,6 +467,7 @@ const ART={
  arch:()=>SV('<path d="M40 120V58L90 30L140 58V120"/><path d="M58 120V94H78V120M100 74h22v18h-22zM56 68h20v14H56z" opacity=".7"/><path d="M160 120V44h52v76" opacity=".55"/><path d="M160 64h52M160 84h52M160 104h52M186 44v76" opacity=".4"/><path d="M18 120H228"/><path d="M26 132l8-8 8 8 8-8 8 8 8-8 8 8" opacity=".5"/>'),
  math:()=>SV('<path d="M56 114C64 114 66 106 68 96L80 40C82 30 86 24 94 24" stroke-width="3"/><path d="M108 70H150M129 49V91" opacity=".55"/><circle cx="188" cy="50" r="24" opacity=".55"/><path d="M164 50h48M188 26v48" opacity=".35"/><path d="M118 120L148 92L178 120Z" fill="currentColor" fill-opacity=".2"/><path d="M22 30h22M22 42h14" opacity=".5"/>'),
  pharma:()=>SV('<g transform="rotate(-30 92 72)"><rect x="50" y="56" width="84" height="32" rx="16"/><path d="M92 56V88"/><path d="M66 56H92V88H66a16 16 0 0 1 0-32z" fill="currentColor" fill-opacity=".25" stroke="none"/></g><rect x="152" y="46" width="52" height="76" rx="8"/><rect x="158" y="32" width="40" height="14" rx="3"/><path d="M166 76h24M178 64v24" stroke-width="2.4"/><path d="M22 122h40" opacity=".4"/>'),
+ media:()=>SV('<rect x="20" y="28" width="104" height="84" rx="6"/><path d="M20 46H124M20 94H124" opacity=".55"/>'+[0,1,2,3,4].map(i=>`<rect x="${28+i*20}" y="34" width="8" height="6" rx="1" fill="currentColor" opacity=".5"/><rect x="${28+i*20}" y="100" width="8" height="6" rx="1" fill="currentColor" opacity=".5"/>`).join('')+'<path d="M62 58L86 70L62 82Z" fill="currentColor" fill-opacity=".35"/><path d="M150 62C150 52 158 46 168 46H200C210 46 218 52 218 62L224 96C226 106 214 112 206 104L196 94H172L162 104C154 112 142 106 144 96Z"/><path d="M168 64V80M160 72H176" stroke-width="2.4"/><circle cx="198" cy="66" r="3.5" fill="currentColor"/><circle cx="206" cy="76" r="3.5" fill="currentColor" opacity=".6"/>'),
  edu:()=>SV('<rect x="40" y="92" width="120" height="16" rx="3"/><rect x="52" y="74" width="104" height="16" rx="3" opacity=".75"/><rect x="46" y="56" width="96" height="16" rx="3" opacity=".55"/><path d="M178 40L208 28L238 40L208 52Z" fill="currentColor" fill-opacity=".25"/><path d="M192 46V60C200 66 216 66 224 60V46M234 42V64"/><path d="M14 120H226" opacity=".35"/>')
 };
 const art=id=>(ART[id]||ART.edu)();

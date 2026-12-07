@@ -16,6 +16,11 @@
    "desc": "Building, testing and shipping real software and websites."
   },
   {
+   "id": "media",
+   "name": "Media & Games",
+   "desc": "Generating images and video with code and models, and building and remaking games."
+  },
+  {
    "id": "cloud",
    "name": "Cloud & Operations",
    "desc": "Running cloud services and fixing them when they break."
@@ -23,7 +28,7 @@
   {
    "id": "sys",
    "name": "Systems & Networking",
-   "desc": "Operating systems, large-scale infrastructure and high-speed networks."
+   "desc": "Operating systems, large-scale infrastructure, high-speed networks and edge computing."
   },
   {
    "id": "tel",
@@ -33,17 +38,17 @@
   {
    "id": "hw",
    "name": "Chips & Hardware",
-   "desc": "Designing, checking and speeding up chips, GPUs and embedded devices."
+   "desc": "Designing, checking and speeding up chips, GPUs and NPUs."
   },
   {
    "id": "rob",
    "name": "Robotics & Embodied AI",
-   "desc": "Robots and drones that sense, plan and act, and the first-person data behind them."
+   "desc": "Robots, drones and smart homes that sense, plan and act, and the first-person data behind them."
   },
   {
    "id": "eng",
    "name": "Engineering & Manufacturing",
-   "desc": "Vehicles, sound, and the CAD models behind them."
+   "desc": "Vehicles, sound, rocket engines, and the CAD and simulation models behind them."
   },
   {
    "id": "arch",
@@ -58,7 +63,7 @@
   {
    "id": "math",
    "name": "Mathematics",
-   "desc": "Proofs and problem solving at research level."
+   "desc": "Proofs, problem solving and differential equations at research level."
   },
   {
    "id": "phys",
@@ -73,7 +78,7 @@
   {
    "id": "life",
    "name": "Biology & Neuroscience",
-   "desc": "Biology and brain signals."
+   "desc": "Biology, cell dynamics and brain signals."
   },
   {
    "id": "med",
@@ -87,13 +92,13 @@
   },
   {
    "id": "edu",
-   "name": "Education",
-   "desc": "Research on how people teach and learn."
+   "name": "Research & Education",
+   "desc": "Education research, research-level science questions and revising academic papers."
   },
   {
    "id": "biz",
    "name": "Business & Economics",
-   "desc": "Strategy, economics, operations research and tendering."
+   "desc": "Strategy, economics, operations research, tendering, consulting and negotiation."
   },
   {
    "id": "fin",
@@ -157,10 +162,28 @@
    }
   },
   {
+   "slug": "rsi",
+   "code": "RSI",
+   "name": "Recursive Self-Improvement",
+   "area": "ai",
+   "shared": true,
+   "status": "In development",
+   "example": "Improve an agent's own training loop",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
    "slug": "imgc",
    "code": "IMG",
    "name": "Coding Agents for Image Generation",
-   "area": "ai",
+   "area": "media",
    "shared": false,
    "status": "In development",
    "example": "Write code that renders an image to match a reference",
@@ -175,13 +198,49 @@
    }
   },
   {
-   "slug": "rsi",
-   "code": "RSI",
-   "name": "Recursive Self-Improvement",
-   "area": "ai",
+   "slug": "vid",
+   "code": "VID",
+   "name": "Video Generation",
+   "area": "media",
+   "shared": false,
+   "status": "In development",
+   "example": "Produce a short product video that follows a storyboard",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "remake",
+   "code": "GRM",
+   "name": "Game Remake",
+   "area": "media",
    "shared": true,
    "status": "In development",
-   "example": "Improve an agent's own training loop",
+   "example": "Rebuild a classic arcade game from gameplay footage",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "gamedev",
+   "code": "GDEV",
+   "name": "Game Development",
+   "area": "media",
+   "shared": true,
+   "status": "In development",
+   "example": "Build a playable game level with working game logic",
    "description": "",
    "paper": null,
    "examples": [],
@@ -391,6 +450,24 @@
    }
   },
   {
+   "slug": "edge",
+   "code": "EDGE",
+   "name": "Edge Computing",
+   "area": "sys",
+   "shared": false,
+   "status": "In development",
+   "example": "Split a video-analytics job between edge devices and the cloud",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
    "slug": "tel",
    "code": "TEL",
    "name": "Telecommunications",
@@ -481,13 +558,13 @@
    }
   },
   {
-   "slug": "emb",
-   "code": "EMB",
-   "name": "Embedded Systems",
+   "slug": "eda",
+   "code": "EDA",
+   "name": "Electronic Design Automation",
    "area": "hw",
-   "shared": false,
+   "shared": true,
    "status": "In development",
-   "example": "Fix a timing bug in motor-control firmware",
+   "example": "Fix design-rule violations in a layout",
    "description": "",
    "paper": null,
    "examples": [],
@@ -499,13 +576,13 @@
    }
   },
   {
-   "slug": "eda",
-   "code": "EDA",
-   "name": "Electronic Design Automation",
+   "slug": "npu",
+   "code": "NPU",
+   "name": "NPU",
    "area": "hw",
    "shared": true,
    "status": "In development",
-   "example": "Fix design-rule violations in a layout",
+   "example": "Map a neural network onto an NPU and make it run faster",
    "description": "",
    "paper": null,
    "examples": [],
@@ -560,6 +637,24 @@
    "shared": false,
    "status": "In development",
    "example": "Label the actions in a first-person cooking video",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "home",
+   "code": "HOME",
+   "name": "Home Intelligence",
+   "area": "rob",
+   "shared": false,
+   "status": "In development",
+   "example": "Set up a home's devices to follow a family's daily routine",
    "description": "",
    "paper": null,
    "examples": [],
@@ -632,6 +727,24 @@
    "shared": true,
    "status": "In development",
    "example": "Model a bracket from an engineering drawing",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "cae",
+   "code": "CAE",
+   "name": "Rocket Engine CAE",
+   "area": "eng",
+   "shared": true,
+   "status": "In development",
+   "example": "Set up a simulation of a rocket engine's combustion chamber",
    "description": "",
    "paper": null,
    "examples": [],
@@ -740,6 +853,24 @@
    "shared": false,
    "status": "In development",
    "example": "Write a complete proof of a research-level lemma",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "pde",
+   "code": "PDE",
+   "name": "Partial Differential Equations",
+   "area": "math",
+   "shared": false,
+   "status": "In development",
+   "example": "Solve a heat-flow equation and check the error against a reference",
    "description": "",
    "paper": null,
    "examples": [],
@@ -895,6 +1026,24 @@
    }
   },
   {
+   "slug": "cell",
+   "code": "CELL",
+   "name": "Cell Dynamics",
+   "area": "life",
+   "shared": true,
+   "status": "In development",
+   "example": "Fit a model of cell growth to time-lapse microscope data",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
    "slug": "med",
    "code": "MED",
    "name": "Medical Imaging",
@@ -1003,6 +1152,42 @@
    }
   },
   {
+   "slug": "paper",
+   "code": "PAPER",
+   "name": "Paper Revision",
+   "area": "edu",
+   "shared": false,
+   "status": "In development",
+   "example": "Revise a paper draft to answer reviewers' comments",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "sle",
+   "code": "SLE",
+   "name": "Science Last Exam (SLE)",
+   "area": "edu",
+   "shared": true,
+   "status": "In development",
+   "example": "Answer a research-level question that spans several sciences",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
    "slug": "str",
    "code": "STR",
    "name": "Strategy",
@@ -1064,6 +1249,42 @@
    "shared": true,
    "status": "In development",
    "example": "Estimate the effect of a policy change",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "consult",
+   "code": "IRC",
+   "name": "Industry Research & Consulting",
+   "area": "biz",
+   "shared": true,
+   "status": "In development",
+   "example": "Write a market-entry brief for a client in a new industry",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "neg",
+   "code": "NEG",
+   "name": "Negotiation",
+   "area": "biz",
+   "shared": true,
+   "status": "In development",
+   "example": "Negotiate a supplier contract within a set budget",
    "description": "",
    "paper": null,
    "examples": [],

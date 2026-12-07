@@ -5,7 +5,7 @@ domain and field names, illustrative example tasks, the scoring method and
 the release plan. Fonts are built into the file, so the page loads nothing
 from anywhere else. The proposal form is a Google Form that opens in a new tab.
 
-EFE is one benchmark. It is made of 58 **domains**, grouped into 20 **fields**.
+EFE is one benchmark. It is made of 70 **domains**, grouped into 21 **fields**.
 
 ## Put it on GitHub Pages
 
@@ -27,8 +27,11 @@ The published file is `index.html`. It is generated from the `src/` folder:
 - `src/template.html`: layout, styles and code
 - `src/data.json`: everything the site shows (domains, fields, rules, figures)
 - `src/build.py`: puts template, data and fonts together
+- `src/formurl.txt`: the Google Form link used by the build
 
-To rebuild: `python3 src/build.py <fonts-folder> "<google-form-link>" index.html`.
+To rebuild: `python3 src/build.py <fonts-folder> "$(cat src/formurl.txt)" index.html`.
+The fonts folder holds the Inter and JetBrains Mono `.woff2` files from
+fontsource (5.1.0); `build.py` lists the exact file paths it expects.
 Small text changes can also be made directly in `index.html` (search for
 `const DATA`), but then copy them back into `data.json` too.
 
@@ -64,7 +67,7 @@ The menu is: Leaderboard · Domains · How it works, plus a Contribute button.
   show, and how models are scored.
 - **Domains** (`#/domains`): all domains by field, with search (names, fields
   and example tasks), a field dropdown and a Core / Joint filter. When a
-  filter is on, it shows "Showing N of 58 domains".
+  filter is on, it shows "Showing N of 70 domains".
 - The browser's Back button returns to the same spot (and the same search or
   field). Arriving from a menu link starts fresh at the top.
 - **Domain pages** (`#/d/<slug>`).
@@ -82,10 +85,11 @@ one-line description shown in "Explore by field".
 Colors follow this order around a color wheel, so neighbouring fields get
 neighbouring colors and the wheel reads as one gradient. Keep related fields
 next to each other. Adding, removing or moving a field recolors the rest
-automatically. Each field also has a line drawing (14 are built in; a new
+automatically. Each field also has a line drawing (21 are built in; a new
 field id falls back to the generic one).
 
-**`benchmarks`**: one entry per domain (the key keeps its old name):
+**`benchmarks`**: one entry per domain (the key keeps its old name). Within
+each field, list the joint domains last.
 - `slug`: its web address, `#/d/<slug>`
 - `code`: the badge text
 - `name`, `area` (a field id), `status`

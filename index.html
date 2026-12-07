@@ -76,7 +76,7 @@ svg{display:block}
 
 /* ---------- hero: a calm wheel of benchmark tiles ---------- */
 .hero{position:relative;height:clamp(640px,80vh,670px);overflow:hidden;background:radial-gradient(1100px 720px at 50% 42%,var(--glow) 0%,transparent 70%);user-select:none;-webkit-user-select:none;touch-action:pan-y;
-  --R:1150px;--t:84px;--lw:98px;--top:118px}
+  --R:1250px;--t:78px;--lw:92px;--top:118px}
 .ring{position:absolute;left:50%;top:calc(var(--top) + var(--R));width:0;height:0;transform:rotate(var(--rot,0deg));transition:transform 1s cubic-bezier(.22,.72,.2,1)}
 .ring.drag{transition:none}
 .arc{position:absolute;--Ra:var(--R);left:calc(var(--Ra) * -1);top:calc(var(--Ra) * -1);width:calc(var(--Ra) * 2);height:calc(var(--Ra) * 2);border-radius:50%;pointer-events:none;opacity:.55;
@@ -326,7 +326,7 @@ details.more-crit[open]{padding-bottom:16px}
 .nf{min-height:60vh;display:grid;place-items:center;text-align:center;padding:120px 20px 40px}
 
 /* ---------- responsive ---------- */
-@media (max-width:1100px){.hero{--R:1000px;--t:74px;--lw:86px}}
+@media (max-width:1100px){.hero{--R:1080px;--t:68px;--lw:80px}}
 @media (max-width:900px){
   .nav,.right .desk{display:none}
   .menu-btn{display:inline-flex}
@@ -411,6 +411,11 @@ const DATA = {
    "desc": "Building, testing and shipping real software and websites."
   },
   {
+   "id": "media",
+   "name": "Media & Games",
+   "desc": "Generating images and video with code and models, and building and remaking games."
+  },
+  {
    "id": "cloud",
    "name": "Cloud & Operations",
    "desc": "Running cloud services and fixing them when they break."
@@ -418,7 +423,7 @@ const DATA = {
   {
    "id": "sys",
    "name": "Systems & Networking",
-   "desc": "Operating systems, large-scale infrastructure and high-speed networks."
+   "desc": "Operating systems, large-scale infrastructure, high-speed networks and edge computing."
   },
   {
    "id": "tel",
@@ -428,17 +433,17 @@ const DATA = {
   {
    "id": "hw",
    "name": "Chips & Hardware",
-   "desc": "Designing, checking and speeding up chips, GPUs and embedded devices."
+   "desc": "Designing, checking and speeding up chips, GPUs and NPUs."
   },
   {
    "id": "rob",
    "name": "Robotics & Embodied AI",
-   "desc": "Robots and drones that sense, plan and act, and the first-person data behind them."
+   "desc": "Robots, drones and smart homes that sense, plan and act, and the first-person data behind them."
   },
   {
    "id": "eng",
    "name": "Engineering & Manufacturing",
-   "desc": "Vehicles, sound, and the CAD models behind them."
+   "desc": "Vehicles, sound, rocket engines, and the CAD and simulation models behind them."
   },
   {
    "id": "arch",
@@ -453,7 +458,7 @@ const DATA = {
   {
    "id": "math",
    "name": "Mathematics",
-   "desc": "Proofs and problem solving at research level."
+   "desc": "Proofs, problem solving and differential equations at research level."
   },
   {
    "id": "phys",
@@ -468,7 +473,7 @@ const DATA = {
   {
    "id": "life",
    "name": "Biology & Neuroscience",
-   "desc": "Biology and brain signals."
+   "desc": "Biology, cell dynamics and brain signals."
   },
   {
    "id": "med",
@@ -482,13 +487,13 @@ const DATA = {
   },
   {
    "id": "edu",
-   "name": "Education",
-   "desc": "Research on how people teach and learn."
+   "name": "Research & Education",
+   "desc": "Education research, research-level science questions and revising academic papers."
   },
   {
    "id": "biz",
    "name": "Business & Economics",
-   "desc": "Strategy, economics, operations research and tendering."
+   "desc": "Strategy, economics, operations research, tendering, consulting and negotiation."
   },
   {
    "id": "fin",
@@ -552,10 +557,28 @@ const DATA = {
    }
   },
   {
+   "slug": "rsi",
+   "code": "RSI",
+   "name": "Recursive Self-Improvement",
+   "area": "ai",
+   "shared": true,
+   "status": "In development",
+   "example": "Improve an agent's own training loop",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
    "slug": "imgc",
    "code": "IMG",
    "name": "Coding Agents for Image Generation",
-   "area": "ai",
+   "area": "media",
    "shared": false,
    "status": "In development",
    "example": "Write code that renders an image to match a reference",
@@ -570,13 +593,49 @@ const DATA = {
    }
   },
   {
-   "slug": "rsi",
-   "code": "RSI",
-   "name": "Recursive Self-Improvement",
-   "area": "ai",
+   "slug": "vid",
+   "code": "VID",
+   "name": "Video Generation",
+   "area": "media",
+   "shared": false,
+   "status": "In development",
+   "example": "Produce a short product video that follows a storyboard",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "remake",
+   "code": "GRM",
+   "name": "Game Remake",
+   "area": "media",
    "shared": true,
    "status": "In development",
-   "example": "Improve an agent's own training loop",
+   "example": "Rebuild a classic arcade game from gameplay footage",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "gamedev",
+   "code": "GDEV",
+   "name": "Game Development",
+   "area": "media",
+   "shared": true,
+   "status": "In development",
+   "example": "Build a playable game level with working game logic",
    "description": "",
    "paper": null,
    "examples": [],
@@ -786,6 +845,24 @@ const DATA = {
    }
   },
   {
+   "slug": "edge",
+   "code": "EDGE",
+   "name": "Edge Computing",
+   "area": "sys",
+   "shared": false,
+   "status": "In development",
+   "example": "Split a video-analytics job between edge devices and the cloud",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
    "slug": "tel",
    "code": "TEL",
    "name": "Telecommunications",
@@ -876,13 +953,13 @@ const DATA = {
    }
   },
   {
-   "slug": "emb",
-   "code": "EMB",
-   "name": "Embedded Systems",
+   "slug": "eda",
+   "code": "EDA",
+   "name": "Electronic Design Automation",
    "area": "hw",
-   "shared": false,
+   "shared": true,
    "status": "In development",
-   "example": "Fix a timing bug in motor-control firmware",
+   "example": "Fix design-rule violations in a layout",
    "description": "",
    "paper": null,
    "examples": [],
@@ -894,13 +971,13 @@ const DATA = {
    }
   },
   {
-   "slug": "eda",
-   "code": "EDA",
-   "name": "Electronic Design Automation",
+   "slug": "npu",
+   "code": "NPU",
+   "name": "NPU",
    "area": "hw",
    "shared": true,
    "status": "In development",
-   "example": "Fix design-rule violations in a layout",
+   "example": "Map a neural network onto an NPU and make it run faster",
    "description": "",
    "paper": null,
    "examples": [],
@@ -955,6 +1032,24 @@ const DATA = {
    "shared": false,
    "status": "In development",
    "example": "Label the actions in a first-person cooking video",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "home",
+   "code": "HOME",
+   "name": "Home Intelligence",
+   "area": "rob",
+   "shared": false,
+   "status": "In development",
+   "example": "Set up a home's devices to follow a family's daily routine",
    "description": "",
    "paper": null,
    "examples": [],
@@ -1027,6 +1122,24 @@ const DATA = {
    "shared": true,
    "status": "In development",
    "example": "Model a bracket from an engineering drawing",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "cae",
+   "code": "CAE",
+   "name": "Rocket Engine CAE",
+   "area": "eng",
+   "shared": true,
+   "status": "In development",
+   "example": "Set up a simulation of a rocket engine's combustion chamber",
    "description": "",
    "paper": null,
    "examples": [],
@@ -1135,6 +1248,24 @@ const DATA = {
    "shared": false,
    "status": "In development",
    "example": "Write a complete proof of a research-level lemma",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "pde",
+   "code": "PDE",
+   "name": "Partial Differential Equations",
+   "area": "math",
+   "shared": false,
+   "status": "In development",
+   "example": "Solve a heat-flow equation and check the error against a reference",
    "description": "",
    "paper": null,
    "examples": [],
@@ -1290,6 +1421,24 @@ const DATA = {
    }
   },
   {
+   "slug": "cell",
+   "code": "CELL",
+   "name": "Cell Dynamics",
+   "area": "life",
+   "shared": true,
+   "status": "In development",
+   "example": "Fit a model of cell growth to time-lapse microscope data",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
    "slug": "med",
    "code": "MED",
    "name": "Medical Imaging",
@@ -1398,6 +1547,42 @@ const DATA = {
    }
   },
   {
+   "slug": "paper",
+   "code": "PAPER",
+   "name": "Paper Revision",
+   "area": "edu",
+   "shared": false,
+   "status": "In development",
+   "example": "Revise a paper draft to answer reviewers' comments",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "sle",
+   "code": "SLE",
+   "name": "Science Last Exam (SLE)",
+   "area": "edu",
+   "shared": true,
+   "status": "In development",
+   "example": "Answer a research-level question that spans several sciences",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
    "slug": "str",
    "code": "STR",
    "name": "Strategy",
@@ -1459,6 +1644,42 @@ const DATA = {
    "shared": true,
    "status": "In development",
    "example": "Estimate the effect of a policy change",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "consult",
+   "code": "IRC",
+   "name": "Industry Research & Consulting",
+   "area": "biz",
+   "shared": true,
+   "status": "In development",
+   "example": "Write a market-entry brief for a client in a new industry",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "neg",
+   "code": "NEG",
+   "name": "Negotiation",
+   "area": "biz",
+   "shared": true,
+   "status": "In development",
+   "example": "Negotiate a supplier contract within a set budget",
    "description": "",
    "paper": null,
    "examples": [],
@@ -1636,6 +1857,7 @@ const ART={
  arch:()=>SV('<path d="M40 120V58L90 30L140 58V120"/><path d="M58 120V94H78V120M100 74h22v18h-22zM56 68h20v14H56z" opacity=".7"/><path d="M160 120V44h52v76" opacity=".55"/><path d="M160 64h52M160 84h52M160 104h52M186 44v76" opacity=".4"/><path d="M18 120H228"/><path d="M26 132l8-8 8 8 8-8 8 8 8-8 8 8" opacity=".5"/>'),
  math:()=>SV('<path d="M56 114C64 114 66 106 68 96L80 40C82 30 86 24 94 24" stroke-width="3"/><path d="M108 70H150M129 49V91" opacity=".55"/><circle cx="188" cy="50" r="24" opacity=".55"/><path d="M164 50h48M188 26v48" opacity=".35"/><path d="M118 120L148 92L178 120Z" fill="currentColor" fill-opacity=".2"/><path d="M22 30h22M22 42h14" opacity=".5"/>'),
  pharma:()=>SV('<g transform="rotate(-30 92 72)"><rect x="50" y="56" width="84" height="32" rx="16"/><path d="M92 56V88"/><path d="M66 56H92V88H66a16 16 0 0 1 0-32z" fill="currentColor" fill-opacity=".25" stroke="none"/></g><rect x="152" y="46" width="52" height="76" rx="8"/><rect x="158" y="32" width="40" height="14" rx="3"/><path d="M166 76h24M178 64v24" stroke-width="2.4"/><path d="M22 122h40" opacity=".4"/>'),
+ media:()=>SV('<rect x="20" y="28" width="104" height="84" rx="6"/><path d="M20 46H124M20 94H124" opacity=".55"/>'+[0,1,2,3,4].map(i=>`<rect x="${28+i*20}" y="34" width="8" height="6" rx="1" fill="currentColor" opacity=".5"/><rect x="${28+i*20}" y="100" width="8" height="6" rx="1" fill="currentColor" opacity=".5"/>`).join('')+'<path d="M62 58L86 70L62 82Z" fill="currentColor" fill-opacity=".35"/><path d="M150 62C150 52 158 46 168 46H200C210 46 218 52 218 62L224 96C226 106 214 112 206 104L196 94H172L162 104C154 112 142 106 144 96Z"/><path d="M168 64V80M160 72H176" stroke-width="2.4"/><circle cx="198" cy="66" r="3.5" fill="currentColor"/><circle cx="206" cy="76" r="3.5" fill="currentColor" opacity=".6"/>'),
  edu:()=>SV('<rect x="40" y="92" width="120" height="16" rx="3"/><rect x="52" y="74" width="104" height="16" rx="3" opacity=".75"/><rect x="46" y="56" width="96" height="16" rx="3" opacity=".55"/><path d="M178 40L208 28L238 40L208 52Z" fill="currentColor" fill-opacity=".25"/><path d="M192 46V60C200 66 216 66 224 60V46M234 42V64"/><path d="M14 120H226" opacity=".35"/>')
 };
 const art=id=>(ART[id]||ART.edu)();
