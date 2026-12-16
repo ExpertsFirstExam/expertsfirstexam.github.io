@@ -38,12 +38,12 @@
   {
    "id": "hw",
    "name": "Chips & Hardware",
-   "desc": "Designing, checking and speeding up chips, GPUs and NPUs."
+   "desc": "Designing chips, improving GPU and NPU performance, and testing hardware."
   },
   {
    "id": "rob",
    "name": "Robotics & Embodied AI",
-   "desc": "Robots, drones and smart homes that sense, plan and act, and the first-person data behind them."
+   "desc": "How robots, drones, self-driving cars and smart homes use sensor data to plan and act."
   },
   {
    "id": "eng",
@@ -73,7 +73,7 @@
   {
    "id": "chem",
    "name": "Chemistry & Materials",
-   "desc": "Chemistry, materials, batteries and hands-on wet-lab work."
+   "desc": "Chemistry, theoretical models of electrochemical reactions and hands-on lab work."
   },
   {
    "id": "life",
@@ -93,7 +93,12 @@
   {
    "id": "edu",
    "name": "Research & Education",
-   "desc": "Education research, research-level science questions and revising academic papers."
+   "desc": "Teaching, education research, academic competitions, science questions and paper revision."
+  },
+  {
+   "id": "office",
+   "name": "Workplace Tools",
+   "desc": "Working across shared documents, calendars and spreadsheets to keep a team on track."
   },
   {
    "id": "biz",
@@ -103,7 +108,7 @@
   {
    "id": "fin",
    "name": "Finance & Markets",
-   "desc": "Trading, investing, crypto and prediction markets."
+   "desc": "Trading, investing, Web3 and prediction markets."
   }
  ],
  "benchmarks": [
@@ -169,78 +174,6 @@
    "shared": true,
    "status": "In development",
    "example": "Improve an agent's own training loop",
-   "description": "",
-   "paper": null,
-   "examples": [],
-   "taxonomy": [],
-   "team": {
-    "leads": [],
-    "members": [],
-    "contributors": []
-   }
-  },
-  {
-   "slug": "imgc",
-   "code": "IMG",
-   "name": "Coding Agents for Image Generation",
-   "area": "media",
-   "shared": false,
-   "status": "In development",
-   "example": "Write code that renders an image to match a reference",
-   "description": "",
-   "paper": null,
-   "examples": [],
-   "taxonomy": [],
-   "team": {
-    "leads": [],
-    "members": [],
-    "contributors": []
-   }
-  },
-  {
-   "slug": "vid",
-   "code": "VID",
-   "name": "Video Generation",
-   "area": "media",
-   "shared": false,
-   "status": "In development",
-   "example": "Produce a short product video that follows a storyboard",
-   "description": "",
-   "paper": null,
-   "examples": [],
-   "taxonomy": [],
-   "team": {
-    "leads": [],
-    "members": [],
-    "contributors": []
-   }
-  },
-  {
-   "slug": "remake",
-   "code": "GRM",
-   "name": "Game Remake",
-   "area": "media",
-   "shared": true,
-   "status": "In development",
-   "example": "Rebuild a classic arcade game from gameplay footage",
-   "description": "",
-   "paper": null,
-   "examples": [],
-   "taxonomy": [],
-   "team": {
-    "leads": [],
-    "members": [],
-    "contributors": []
-   }
-  },
-  {
-   "slug": "gamedev",
-   "code": "GDEV",
-   "name": "Game Development",
-   "area": "media",
-   "shared": true,
-   "status": "In development",
-   "example": "Build a playable game level with working game logic",
    "description": "",
    "paper": null,
    "examples": [],
@@ -331,6 +264,78 @@
    "shared": true,
    "status": "In development",
    "example": "Fix a broken checkout flow in a web app",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "imgc",
+   "code": "IMG",
+   "name": "Coding Agents for Image Generation",
+   "area": "media",
+   "shared": false,
+   "status": "In development",
+   "example": "Write code that renders an image to match a reference",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "vid",
+   "code": "VID",
+   "name": "Video Generation",
+   "area": "media",
+   "shared": false,
+   "status": "In development",
+   "example": "Produce a short product video that follows a storyboard",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "remake",
+   "code": "GRM",
+   "name": "Game Remake",
+   "area": "media",
+   "shared": true,
+   "status": "In development",
+   "example": "Rebuild a classic arcade game from gameplay footage",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "gamedev",
+   "code": "GDEV",
+   "name": "Game Development",
+   "area": "media",
+   "shared": true,
+   "status": "In development",
+   "example": "Build a playable game level with working game logic",
    "description": "",
    "paper": null,
    "examples": [],
@@ -486,24 +491,6 @@
    }
   },
   {
-   "slug": "oran",
-   "code": "ORAN",
-   "name": "Open RAN",
-   "area": "tel",
-   "shared": false,
-   "status": "In development",
-   "example": "Tune a radio scheduler for fairness",
-   "description": "",
-   "paper": null,
-   "examples": [],
-   "taxonomy": [],
-   "team": {
-    "leads": [],
-    "members": [],
-    "contributors": []
-   }
-  },
-  {
    "slug": "chip",
    "code": "CHIP",
    "name": "Chip Design",
@@ -547,6 +534,24 @@
    "shared": false,
    "status": "In development",
    "example": "Port an accelerator kernel to an FPGA",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "hardware",
+   "code": "HW",
+   "name": "Hardware Tasks",
+   "area": "hw",
+   "shared": false,
+   "status": "In development",
+   "example": "Match a board’s test results to its power specifications",
    "description": "",
    "paper": null,
    "examples": [],
@@ -655,6 +660,24 @@
    "shared": false,
    "status": "In development",
    "example": "Set up a home's devices to follow a family's daily routine",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "av",
+   "code": "AV",
+   "name": "Autonomous Driving",
+   "area": "rob",
+   "shared": false,
+   "status": "In development",
+   "example": "Find where a simulated car missed a lane change and explain why",
    "description": "",
    "paper": null,
    "examples": [],
@@ -954,13 +977,13 @@
    }
   },
   {
-   "slug": "mat",
-   "code": "MAT",
-   "name": "Materials & Electrochemistry",
+   "slug": "wet",
+   "code": "WET",
+   "name": "Wet Lab",
    "area": "chem",
    "shared": false,
    "status": "In development",
-   "example": "Estimate a battery's capacity fade from cycling data",
+   "example": "Turn a paper's methods into a lab protocol",
    "description": "",
    "paper": null,
    "examples": [],
@@ -972,13 +995,13 @@
    }
   },
   {
-   "slug": "wet",
-   "code": "WET",
-   "name": "Wet Lab",
+   "slug": "tec",
+   "code": "TEC",
+   "name": "Theoretical Electrochemistry",
    "area": "chem",
    "shared": false,
    "status": "In development",
-   "example": "Turn a paper's methods into a lab protocol",
+   "example": "Predict how cell voltage changes with ion concentration",
    "description": "",
    "paper": null,
    "examples": [],
@@ -1188,6 +1211,78 @@
    }
   },
   {
+   "slug": "olympiads",
+   "code": "OLY",
+   "name": "Academic Olympiads",
+   "area": "edu",
+   "shared": true,
+   "status": "In development",
+   "example": "Find the first gap in a geometry proof and complete the argument",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "education",
+   "code": "EDU",
+   "name": "Education",
+   "area": "edu",
+   "shared": true,
+   "status": "In development",
+   "example": "Design a fractions lesson around mistakes in sample student work",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "cowork",
+   "code": "CW",
+   "name": "Co-Work",
+   "area": "office",
+   "shared": false,
+   "status": "In development",
+   "example": "Turn meeting notes into a shared project plan with deadlines",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "workbuddy",
+   "code": "WB",
+   "name": "WorkBuddy",
+   "area": "office",
+   "shared": true,
+   "status": "In development",
+   "example": "Combine weekly team reports into a briefing and flag missed deadlines",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
    "slug": "str",
    "code": "STR",
    "name": "Strategy",
@@ -1332,13 +1427,13 @@
    }
   },
   {
-   "slug": "cry",
-   "code": "CRY",
-   "name": "Crypto",
+   "slug": "web3",
+   "code": "WEB3",
+   "name": "Web3",
    "area": "fin",
    "shared": false,
    "status": "In development",
-   "example": "Audit a smart contract for a reentrancy bug",
+   "example": "Reconcile a community treasury report with on-chain transfers",
    "description": "",
    "paper": null,
    "examples": [],

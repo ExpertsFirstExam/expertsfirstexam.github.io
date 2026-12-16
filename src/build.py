@@ -25,5 +25,6 @@ assert {b['area'] for b in data['benchmarks']} <= {a['id'] for a in data['areas'
 html = (here / 'template.html').read_text(encoding='utf8')
 html = html.replace('__FONTS__', css).replace("'__FORMURL__'", json.dumps(form_url).replace('"', "'"))
 html = html.replace('__DATA__', json.dumps(data, ensure_ascii=False, indent=1).replace('</', '<\\/'))
-pathlib.Path(out).write_text(html, encoding='utf8')
+html = html.replace('__DOMAIN_COUNT__', str(len(codes))).replace('__FIELD_COUNT__', str(len(data['areas'])))
+pathlib.Path(out).write_bytes(html.encode('utf8'))
 print(f'{out}: {len(html)//1024} KB, {len(data["benchmarks"])} domains')
