@@ -113,7 +113,7 @@ placeholder on the domain's page:
 - `team`: `{"leads": [...], "members": [...], "contributors": [...]}`.
   Names here are public: add people only with their agreement.
 
-**`stats`**: `modelsTarget` (shown as written, e.g. "30–50").
+**`stats`**: `modelsTarget` (shown as written, e.g. "15–20").
 **`seeking`**: fields looking for an expert partner (empty = a "Don't see your
 field?" line instead). **`rules`**: the "What makes a good task" checklist.
 
