@@ -7,7 +7,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#F4F4F3">
 <title>Experts’ First Exam</title>
-<meta name="description" content="Experts’ First Exam (EFE) tests whether AI agents can finish real work done by human experts, across 75 domains in 22 fields.">
+<meta name="description" content="Experts’ First Exam (EFE) tests whether AI agents can finish real work done by human experts, across 84 domains in 22 fields.">
 <meta property="og:title" content="Experts’ First Exam">
 <meta property="og:description" content="We test whether AI agents can finish real work done by human experts.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230B0C0E'/%3E%3Ctext x='16' y='22.5' font-family='Arial,sans-serif' font-weight='700' font-size='17' fill='%23FFFFFF' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
@@ -76,7 +76,7 @@ svg{display:block}
 
 /* ---------- hero: a calm wheel of benchmark tiles ---------- */
 .hero{position:relative;height:clamp(640px,80vh,670px);overflow:hidden;background:radial-gradient(1100px 720px at 50% 42%,var(--glow) 0%,transparent 70%);user-select:none;-webkit-user-select:none;touch-action:pan-y;
-  --R:1340px;--t:78px;--lw:92px;--top:118px}
+  --R:1480px;--t:78px;--lw:92px;--top:118px}
 .ring{position:absolute;left:50%;top:calc(var(--top) + var(--R));width:0;height:0;transform:rotate(var(--rot,0deg));transition:transform 1s cubic-bezier(.22,.72,.2,1)}
 .ring.drag{transition:none}
 .arc{position:absolute;--Ra:var(--R);left:calc(var(--Ra) * -1);top:calc(var(--Ra) * -1);width:calc(var(--Ra) * 2);height:calc(var(--Ra) * 2);border-radius:50%;pointer-events:none;opacity:.55;
@@ -329,7 +329,7 @@ details.more-crit[open]{padding-bottom:16px}
 .nf{min-height:60vh;display:grid;place-items:center;text-align:center;padding:120px 20px 40px}
 
 /* ---------- responsive ---------- */
-@media (max-width:1100px){.hero{--R:1160px;--t:68px;--lw:80px}}
+@media (max-width:1100px){.hero{--R:1280px;--t:68px;--lw:80px}}
 @media (max-width:900px){
   .nav,.right .desk{display:none}
   .menu-btn{display:inline-flex}
@@ -401,7 +401,7 @@ const DATA = {
   {
    "id": "ai",
    "name": "AI Agents",
-   "desc": "Agents that operate computers, learn from their own runs, model the world and improve themselves."
+   "desc": "Agents that use computers, help with personal tasks, model the world and learn from past runs."
   },
   {
    "id": "sec",
@@ -416,7 +416,7 @@ const DATA = {
   {
    "id": "media",
    "name": "Media & Games",
-   "desc": "Generating images and video with code and models, and building and remaking games."
+   "desc": "Generating images and videos, editing footage, and building and remaking games."
   },
   {
    "id": "cloud",
@@ -426,7 +426,7 @@ const DATA = {
   {
    "id": "sys",
    "name": "Systems & Networking",
-   "desc": "Operating systems, large-scale infrastructure, high-speed networks and edge computing."
+   "desc": "Operating systems, file recovery, large-scale infrastructure, high-speed networks and edge computing."
   },
   {
    "id": "tel",
@@ -446,7 +446,7 @@ const DATA = {
   {
    "id": "eng",
    "name": "Engineering & Manufacturing",
-   "desc": "Vehicles, sound, rocket engines, and the CAD and simulation models behind them."
+   "desc": "Vehicle manufacturing, metal inspection, acoustics, CAD and rocket engine simulation."
   },
   {
    "id": "arch",
@@ -466,7 +466,7 @@ const DATA = {
   {
    "id": "phys",
    "name": "Physics",
-   "desc": "Experiments and analysis in physics, quantum systems and lasers."
+   "desc": "Physics problems and experiments, from quantum systems and lasers to stars and planets."
   },
   {
    "id": "chem",
@@ -501,12 +501,12 @@ const DATA = {
   {
    "id": "biz",
    "name": "Business & Economics",
-   "desc": "Strategy, economics, operations research, tendering, consulting and negotiation."
+   "desc": "Business strategy, economic models and simulations, operations research, bidding, consulting and negotiation."
   },
   {
    "id": "fin",
    "name": "Finance & Markets",
-   "desc": "Trading, investing, Web3 and prediction markets."
+   "desc": "Quantitative finance, trading, investing, Web3 and prediction markets."
   }
  ],
  "benchmarks": [
@@ -572,6 +572,42 @@ const DATA = {
    "shared": true,
    "status": "In development",
    "example": "Improve an agent's own training loop",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "personal",
+   "code": "PA",
+   "name": "Personal Agents",
+   "area": "ai",
+   "shared": true,
+   "status": "In development",
+   "example": "Reschedule a trip around a new meeting and flag any conflicts",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "rua",
+   "code": "RUA",
+   "name": "Rua",
+   "area": "ai",
+   "shared": true,
+   "status": "In development",
+   "example": "Compare two task runs and identify where their results diverge",
    "description": "",
    "paper": null,
    "examples": [],
@@ -745,6 +781,24 @@ const DATA = {
    }
   },
   {
+   "slug": "vedit",
+   "code": "VEDIT",
+   "name": "Video Editing",
+   "area": "media",
+   "shared": true,
+   "status": "In development",
+   "example": "Cut an interview to one minute and sync the captions to the final edit",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
    "slug": "aiops",
    "code": "AIOPS",
    "name": "AIOps",
@@ -860,6 +914,24 @@ const DATA = {
    "shared": false,
    "status": "In development",
    "example": "Split a video-analytics job between edge devices and the cloud",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "recovery",
+   "code": "REC",
+   "name": "File Recovery",
+   "area": "sys",
+   "shared": false,
+   "status": "In development",
+   "example": "Restore a damaged project folder from backups and check for missing files",
    "description": "",
    "paper": null,
    "examples": [],
@@ -1141,6 +1213,24 @@ const DATA = {
    }
   },
   {
+   "slug": "ndt",
+   "code": "NDT",
+   "name": "Nondestructive Testing of Metals",
+   "area": "eng",
+   "shared": false,
+   "status": "In development",
+   "example": "Locate possible weld defects on an ultrasonic scan",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
    "slug": "cad",
    "code": "CAD",
    "name": "CAD",
@@ -1346,6 +1436,42 @@ const DATA = {
    "shared": false,
    "status": "In development",
    "example": "Align a beam path and verify focus quality",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "pfe",
+   "code": "PFE",
+   "name": "Physics First Exam",
+   "area": "phys",
+   "shared": true,
+   "status": "In development",
+   "example": "Derive a pendulum’s period and check it against timing data",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "astro",
+   "code": "ASTRO",
+   "name": "Astrophysics",
+   "area": "phys",
+   "shared": true,
+   "status": "In development",
+   "example": "Estimate an exoplanet’s orbital period from a star’s light curve",
    "description": "",
    "paper": null,
    "examples": [],
@@ -1735,6 +1861,24 @@ const DATA = {
    }
   },
   {
+   "slug": "cecon",
+   "code": "CECON",
+   "name": "Computational Economics",
+   "area": "biz",
+   "shared": false,
+   "status": "In development",
+   "example": "Simulate how a change in bus fares affects demand across neighborhoods",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
    "slug": "econ",
    "code": "ECON",
    "name": "Economics",
@@ -1859,6 +2003,24 @@ const DATA = {
     "members": [],
     "contributors": []
    }
+  },
+  {
+   "slug": "quant",
+   "code": "QUANT",
+   "name": "Quantitative Finance",
+   "area": "fin",
+   "shared": true,
+   "status": "In development",
+   "example": "Backtest a trading strategy with fees and compare it with a market index",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
   }
  ],
  "seeking": [],
@@ -1921,7 +2083,7 @@ const I={
 };
 const lc=code=>code.length>=5?'l5':code.length===4?'l4':'';
 // soft hyphens so long single words can break under a tile, in every browser
-const SHY={Theoretical:'Theo\u00ADretical',Autonomous:'Auto\u00ADnomous',Telecommunications:'Tele\u00ADcommuni\u00ADcations',Pharmaceuticals:'Pharma\u00ADceuticals',Infrastructure:'Infra\u00ADstructure',Manufacturing:'Manu\u00ADfacturing',Improvement:'Improve\u00ADment',Development:'Develop\u00ADment',Electrochemistry:'Electro\u00ADchemistry'};
+const SHY={Nondestructive:'Non\u00ADdestruc\u00ADtive',Computational:'Compu\u00ADtational',Astrophysics:'Astro\u00ADphysics',Quantitative:'Quanti\u00ADtative',Theoretical:'Theo\u00ADretical',Autonomous:'Auto\u00ADnomous',Telecommunications:'Tele\u00ADcommuni\u00ADcations',Pharmaceuticals:'Pharma\u00ADceuticals',Infrastructure:'Infra\u00ADstructure',Manufacturing:'Manu\u00ADfacturing',Improvement:'Improve\u00ADment',Development:'Develop\u00ADment',Electrochemistry:'Electro\u00ADchemistry'};
 const shy=t=>esc(t).replace(/[A-Za-z]{11,}/g,w=>SHY[w]||w);
 const mt=(b,s)=>`<span class="mt fc ${lc(b.code)}" style="${tcv(b)};--s:${s||34}px" aria-hidden="true">${esc(b.code)}</span>`;
 const star=b=>b.shared?'<span class="star" title="Joint domain, co-built with a partner team">*</span>':'';

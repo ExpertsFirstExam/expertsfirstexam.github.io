@@ -5,7 +5,7 @@ domain and field names, illustrative example tasks, the scoring method and
 the release plan. Fonts are built into the file, so the page loads nothing
 from anywhere else. The proposal form is a Google Form that opens in a new tab.
 
-EFE is one benchmark. It covers 75 **domains** in 22 **fields**. The EFE team builds 53 Core domains and works with partners on 22 Joint domains.
+EFE is one benchmark. It covers 84 **domains** in 22 **fields**. The EFE team builds 56 Core domains and works with partners on 28 Joint domains.
 
 ## Put it on GitHub Pages
 
@@ -67,7 +67,7 @@ The menu is: Leaderboard · Domains · How it works, plus a Contribute button.
   show, and how models are scored.
 - **Domains** (`#/domains`): all domains by field, with search (names, fields
   and example tasks), a field dropdown and a Core / Joint filter. When a
-  filter is on, it shows "Showing N of 75 domains".
+  filter is on, it shows "Showing N of 84 domains".
 - The browser's Back button returns to the same spot (and the same search or
   field). Arriving from a menu link starts fresh at the top.
 - **Domain pages** (`#/d/<slug>`).
