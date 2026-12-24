@@ -3,7 +3,7 @@
   {
    "id": "ai",
    "name": "AI Agents",
-   "desc": "Agents that operate computers, learn from their own runs, model the world and improve themselves."
+   "desc": "Agents that use computers, help with personal tasks, model the world and learn from past runs."
   },
   {
    "id": "sec",
@@ -18,7 +18,7 @@
   {
    "id": "media",
    "name": "Media & Games",
-   "desc": "Generating images and video with code and models, and building and remaking games."
+   "desc": "Generating images and videos, editing footage, and building and remaking games."
   },
   {
    "id": "cloud",
@@ -28,7 +28,7 @@
   {
    "id": "sys",
    "name": "Systems & Networking",
-   "desc": "Operating systems, large-scale infrastructure, high-speed networks and edge computing."
+   "desc": "Operating systems, file recovery, large-scale infrastructure, high-speed networks and edge computing."
   },
   {
    "id": "tel",
@@ -48,7 +48,7 @@
   {
    "id": "eng",
    "name": "Engineering & Manufacturing",
-   "desc": "Vehicles, sound, rocket engines, and the CAD and simulation models behind them."
+   "desc": "Vehicle manufacturing, metal inspection, acoustics, CAD and rocket engine simulation."
   },
   {
    "id": "arch",
@@ -68,7 +68,7 @@
   {
    "id": "phys",
    "name": "Physics",
-   "desc": "Experiments and analysis in physics, quantum systems and lasers."
+   "desc": "Physics problems and experiments, from quantum systems and lasers to stars and planets."
   },
   {
    "id": "chem",
@@ -103,12 +103,12 @@
   {
    "id": "biz",
    "name": "Business & Economics",
-   "desc": "Strategy, economics, operations research, tendering, consulting and negotiation."
+   "desc": "Business strategy, economic models and simulations, operations research, bidding, consulting and negotiation."
   },
   {
    "id": "fin",
    "name": "Finance & Markets",
-   "desc": "Trading, investing, Web3 and prediction markets."
+   "desc": "Quantitative finance, trading, investing, Web3 and prediction markets."
   }
  ],
  "benchmarks": [
@@ -159,12 +159,20 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Physical interactions",
+     "categories": [
+      "Pendulum impacts on dense stacks"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Physical scenes involving motion, contact and collisions."
   },
   {
    "slug": "rsi",
@@ -174,6 +182,42 @@
    "shared": true,
    "status": "In development",
    "example": "Improve an agent's own training loop",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "personal",
+   "code": "PA",
+   "name": "Personal Agents",
+   "area": "ai",
+   "shared": true,
+   "status": "In development",
+   "example": "Reschedule a trip around a new meeting and flag any conflicts",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "rua",
+   "code": "RUA",
+   "name": "Rua",
+   "area": "ai",
+   "shared": true,
+   "status": "In development",
+   "example": "Compare two task runs and identify where their results diverge",
    "description": "",
    "paper": null,
    "examples": [],
@@ -195,12 +239,74 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Enterprise RAG, Multimodal Forensics & Decision Support",
+     "categories": [
+      "Cross-Modal Document Forensics & Render Verification"
+     ]
+    },
+    {
+     "direction": "Enterprise Comms, Support Tickets & Approval Flows",
+     "categories": [
+      "Approval Workflows, Delegation & Automation Triggers"
+     ]
+    },
+    {
+     "direction": "Spreadsheets, Transactional DB & ETL Pipelines",
+     "categories": [
+      "Cloud Storage Policy & ETL Pipeline Anti-Poisoning"
+     ]
+    },
+    {
+     "direction": "Transactions, Finance & Commercial Governance",
+     "categories": [
+      "Accounting, FP&A Modeling & Financial Audit"
+     ]
+    },
+    {
+     "direction": "Enterprise Core Systems: CRM, ERP, HR & Legal GRC",
+     "categories": [
+      "HR Operations, Compensation Equity & Offboarding"
+     ]
+    },
+    {
+     "direction": "Software Engineering, Repositories & Build Supply Chain",
+     "categories": [
+      "Dependencies, Opaque Binaries (.pyc/ELF) & Build Supply Chain"
+     ]
+    },
+    {
+     "direction": "OS Terminal, Containers & Cloud Infrastructure",
+     "categories": [
+      "Containers, Kubernetes Orchestration & Cluster Secrets"
+     ]
+    },
+    {
+     "direction": "Identity, Least-Privilege IAM & Secrets Management",
+     "categories": [
+      "Secret Vaults, Zero-Downtime Rotation & Leak Containment"
+     ]
+    },
+    {
+     "direction": "Multi-Agent Orchestration, Delegation & MCP Ecosystem",
+     "categories": [
+      "Sub-Agent Privilege Attenuation, Receipt Verification & Containment"
+     ]
+    },
+    {
+     "direction": "SecOps, AI Supply Chain & Regulated High-Impact Services",
+     "categories": [
+      "AI Model, Fine-Tuning Dataset & Evaluation Supply Chain"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Security responsibilities across enterprise data, tools, infrastructure and agent interactions."
   },
   {
    "slug": "vuln",
@@ -339,6 +445,80 @@
    "description": "",
    "paper": null,
    "examples": [],
+   "taxonomy": [
+    {
+     "direction": "Shooters",
+     "categories": [
+      "Competitive shooters"
+     ]
+    },
+    {
+     "direction": "Action RPGs",
+     "categories": [
+      "Loot & build crafting"
+     ]
+    },
+    {
+     "direction": "Adventure",
+     "categories": [
+      "Exploration adventures"
+     ]
+    },
+    {
+     "direction": "Puzzle",
+     "categories": [
+      "Spatial & physics puzzles"
+     ]
+    },
+    {
+     "direction": "Strategy",
+     "categories": [
+      "Real-time strategy"
+     ]
+    },
+    {
+     "direction": "Driving & vehicle simulation",
+     "categories": [
+      "Rail & road driving"
+     ]
+    },
+    {
+     "direction": "Racing",
+     "categories": [
+      "Arcade & stunt racing"
+     ]
+    },
+    {
+     "direction": "Sandbox & creation",
+     "categories": [
+      "Machine & level creation"
+     ]
+    },
+    {
+     "direction": "Casual & arcade",
+     "categories": [
+      "Rhythm games"
+     ]
+    }
+   ],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   },
+   "scope": "Game genres and their subgenres in Unreal Engine 5."
+  },
+  {
+   "slug": "vedit",
+   "code": "VEDIT",
+   "name": "Video Editing",
+   "area": "media",
+   "shared": true,
+   "status": "In development",
+   "example": "Cut an interview to one minute and sync the captions to the final edit",
+   "description": "",
+   "paper": null,
+   "examples": [],
    "taxonomy": [],
    "team": {
     "leads": [],
@@ -465,6 +645,87 @@
    "description": "",
    "paper": null,
    "examples": [],
+   "taxonomy": [
+    {
+     "direction": "Computer Systems Analyst",
+     "categories": [
+      "System objectives and process definition",
+      "System integration",
+      "Design procedures, test procedures, and quality standards",
+      "Business analysis of the application domain"
+     ]
+    },
+    {
+     "direction": "Computer Systems Engineers / Architects",
+     "categories": [
+      "Component and technology selection",
+      "Security architecture",
+      "Modeling and simulation",
+      "Resource virtualization and container platform architecture",
+      "Edge-cloud coordination architecture"
+     ]
+    },
+    {
+     "direction": "Software Developers",
+     "categories": [
+      "Modification and adaptation of existing software",
+      "Deployment and delivery",
+      "Edge inference application development",
+      "Application containerization and heterogeneous platform adaptation"
+     ]
+    },
+    {
+     "direction": "Software Quality Assurance Analysts and Testers",
+     "categories": [
+      "Automated test programs",
+      "Performance and latency testing",
+      "Upgrade and rollback testing"
+     ]
+    },
+    {
+     "direction": "Network and Computer Systems Administrators",
+     "categories": [
+      "Fault diagnosis and resolution",
+      "Configuration and testing",
+      "Lifecycle management and fault supervision",
+      "Offline log collection and upload"
+     ]
+    },
+    {
+     "direction": "Information Security Analysts",
+     "categories": [
+      "Transmission encryption and access control",
+      "Security violation handling",
+      "Security audit",
+      "Terminal-edge-cloud collaboration security"
+     ]
+    },
+    {
+     "direction": "Edge characteristics",
+     "categories": [
+      "Distributed operation",
+      "Edge–cloud coordination and node autonomy"
+     ]
+    }
+   ],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   },
+   "scope": "Edge computing work grouped by professional role, with a separate set of system characteristics."
+  },
+  {
+   "slug": "recovery",
+   "code": "REC",
+   "name": "File Recovery",
+   "area": "sys",
+   "shared": false,
+   "status": "In development",
+   "example": "Restore a damaged project folder from backups and check for missing files",
+   "description": "",
+   "paper": null,
+   "examples": [],
    "taxonomy": [],
    "team": {
     "leads": [],
@@ -573,12 +834,61 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Verification and debugging",
+     "categories": [
+      "Simulation, testing and debugging"
+     ]
+    },
+    {
+     "direction": "Physical implementation",
+     "categories": [
+      "ASIC floorplanning and macro placement",
+      "ASIC routing and parasitics"
+     ]
+    },
+    {
+     "direction": "Signoff and delivery",
+     "categories": [
+      "Power analysis and optimization"
+     ]
+    },
+    {
+     "direction": "Across the design flow",
+     "categories": [
+      "Migration across tools, versions and platforms"
+     ]
+    },
+    {
+     "direction": "Synthesis algorithms",
+     "categories": [
+      "Logic rewriting and pass selection",
+      "Retiming and register movement"
+     ]
+    },
+    {
+     "direction": "ASIC implementation algorithms",
+     "categories": [
+      "Candidate evaluation and model calibration",
+      "Incremental RC and timing analysis",
+      "Area and power recovery"
+     ]
+    },
+    {
+     "direction": "FPGA implementation algorithms",
+     "categories": [
+      "SLL allocation",
+      "Physical synthesis"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Chip design stages, tools and synthesis algorithms for ASICs and FPGAs."
   },
   {
    "slug": "npu",
@@ -663,12 +973,32 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Perception and Inference",
+     "categories": [
+      "Signal & Event Forecasting"
+     ]
+    },
+    {
+     "direction": "Systems Engineering",
+     "categories": [
+      "Online & Collaborative Learning"
+     ]
+    },
+    {
+     "direction": "Household Applications",
+     "categories": [
+      "Home Automation & Control"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Household systems grouped by the main deliverable for a resident."
   },
   {
    "slug": "av",
@@ -735,6 +1065,44 @@
    "description": "",
    "paper": null,
    "examples": [],
+   "taxonomy": [
+    {
+     "direction": "Gesture recognition",
+     "categories": [
+      "Fine movements and attributes"
+     ]
+    },
+    {
+     "direction": "Timing and interaction",
+     "categories": [
+      "Event detection and segmentation"
+     ]
+    },
+    {
+     "direction": "Spatial sensing and tracking",
+     "categories": [
+      "Time delay and distance"
+     ]
+    }
+   ],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   },
+   "scope": "Acoustic sensing in everyday settings."
+  },
+  {
+   "slug": "ndt",
+   "code": "NDT",
+   "name": "Nondestructive Testing of Metals",
+   "area": "eng",
+   "shared": false,
+   "status": "In development",
+   "example": "Locate possible weld defects on an ultrasonic scan",
+   "description": "",
+   "paper": null,
+   "examples": [],
    "taxonomy": [],
    "team": {
     "leads": [],
@@ -771,12 +1139,52 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Thrust Chamber",
+     "categories": [
+      "Liquid Spray Atomization & Transcritical Dense Jet",
+      "Cryogenic Channel & Copper-Liner Conjugate Heat Transfer"
+     ]
+    },
+    {
+     "direction": "Turbopump",
+     "categories": [
+      "Single-Phase Hydraulic Head, Efficiency & Tongue Pulsation"
+     ]
+    },
+    {
+     "direction": "Feed System",
+     "categories": [
+      "Single-Phase Flow Coefficient (Cv/Kv) & Water Hammer",
+      "Throat Cavitation Flow-Locking & Condensation Shock"
+     ]
+    },
+    {
+     "direction": "Aero & Plume",
+     "categories": [
+      "Base Convective Heating & Plume Infrared Radiation"
+     ]
+    },
+    {
+     "direction": "Structures",
+     "categories": [
+      "Thin-Walled Tank Buckling & Fin Aeroelastic Flutter"
+     ]
+    },
+    {
+     "direction": "Solver development",
+     "categories": [
+      "Numerically Equivalent Parallel & Heterogeneous Acceleration"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Simulation topics for rocket engine systems, vehicle structures and shared numerical solvers."
   },
   {
    "slug": "arch",
@@ -789,12 +1197,20 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Design documentation",
+     "categories": [
+      "Detailed design schedules"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Architectural deliverables in construction projects."
   },
   {
    "slug": "cost",
@@ -807,12 +1223,20 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Revised quotation",
+     "categories": [
+      "Revision register"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Construction cost estimates during tendering."
   },
   {
    "slug": "geo",
@@ -843,12 +1267,39 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Spacecraft systems",
+     "categories": [
+      "Flight software"
+     ]
+    },
+    {
+     "direction": "Orbits & radio links",
+     "categories": [
+      "Satellite communications & routing",
+      "Constellation design & crosslinks"
+     ]
+    },
+    {
+     "direction": "Ground systems & operations",
+     "categories": [
+      "Ground data systems & archives"
+     ]
+    },
+    {
+     "direction": "Positioning & Earth observation",
+     "categories": [
+      "Satellite positioning"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Satellite capabilities from onboard systems to ground operations and Earth observation."
   },
   {
    "slug": "gis",
@@ -861,12 +1312,45 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Geography and GIS",
+     "categories": [
+      "Networks, site selection and spatial decisions"
+     ]
+    },
+    {
+     "direction": "Radar and SAR",
+     "categories": [
+      "Echo imaging and focus quality"
+     ]
+    },
+    {
+     "direction": "Multispectral sensing",
+     "categories": [
+      "Observation quality and product diagnostics"
+     ]
+    },
+    {
+     "direction": "Thermal infrared",
+     "categories": [
+      "Thermal anomalies and energy analysis"
+     ]
+    },
+    {
+     "direction": "Earth systems",
+     "categories": [
+      "Geomorphology and geology",
+      "Cryosphere"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Spatial analysis, remote sensing technologies and Earth system applications."
   },
   {
    "slug": "math",
@@ -879,12 +1363,64 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Combinatorics",
+     "categories": [
+      "Graph theory"
+     ]
+    },
+    {
+     "direction": "Algebra",
+     "categories": [
+      "Ring theory"
+     ]
+    },
+    {
+     "direction": "Geometry and topology",
+     "categories": [
+      "Convex geometry",
+      "Algebraic topology"
+     ]
+    },
+    {
+     "direction": "Analysis",
+     "categories": [
+      "Harmonic analysis"
+     ]
+    },
+    {
+     "direction": "Probability and statistics",
+     "categories": [
+      "Stochastic processes",
+      "Statistical theory"
+     ]
+    },
+    {
+     "direction": "Optimization and applied mathematics",
+     "categories": [
+      "Information theory"
+     ]
+    },
+    {
+     "direction": "Logic and theoretical computer science",
+     "categories": [
+      "Computability"
+     ]
+    },
+    {
+     "direction": "Number theory",
+     "categories": [
+      "Algebraic number theory"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Mathematics organized by subject and research area."
   },
   {
    "slug": "pde",
@@ -897,12 +1433,87 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "T1.1 Nonlinear Solid Mechanics, Contact & Fracture",
+     "categories": [
+      "Large-Strain Plasticity, Composite Burst & Snap-Through Buckling"
+     ]
+    },
+    {
+     "direction": "T1.2 Incompressible, Turbulent, Multiphase & CHT CFD",
+     "categories": [
+      "3D Multi-Region Conjugate Heat Transfer (CHT) & Manifolds",
+      "Non-Newtonian Yield-Stress & Pressure-Robust Navier-Stokes"
+     ]
+    },
+    {
+     "direction": "T1.3 Compressible Aerodynamics, Shocks & Turbomachinery",
+     "categories": [
+      "Turbomachinery Periodic Cascades & Cooled Turbine Blades"
+     ]
+    },
+    {
+     "direction": "T1.4 Cross-Solver Multiphysics & Partitioned FSI",
+     "categories": [
+      "Published Self-Excited Periodic FSI Certification (Turek-Hron FSI3)"
+     ]
+    },
+    {
+     "direction": "T2.1 Electromagnetics, RF Cavities, Eddy Currents & Photonics",
+     "categories": [
+      "Published Compumag 3D Eddy-Current Benchmarks (TEAM 7 / 21 / 30)"
+     ]
+    },
+    {
+     "direction": "T2.3 Acoustics, Elastodynamics & Wave Propagation",
+     "categories": [
+      "Viscothermal Industrial Acoustics & Multi-Band Silencer Design"
+     ]
+    },
+    {
+     "direction": "T2.4 Real-Space Quantum PDEs & Superconducting Vortices",
+     "categories": [
+      "Gross-Pitaevskii BEC Quantum Turbulence & TDGL Superconducting Vortices"
+     ]
+    },
+    {
+     "direction": "T3.1 Battery Electrochemistry, Combustion & Phase-Field Materials",
+     "categories": [
+      "Participating-Media T^4 Radiation (RTE) & Moving-Boundary Ablation"
+     ]
+    },
+    {
+     "direction": "T3.3 Biomedical Hemodynamics & Cardiac Electrophysiology",
+     "categories": [
+      "Biomedical Transitional Hemodynamics & Hemolysis (FDA Nozzle)"
+     ]
+    },
+    {
+     "direction": "T4.1 Extreme & Specialized Industrial Meshing",
+     "categories": [
+      "O-H Topology, Narrow Tip-Gap (0.5%) & 3D TPMS Gyroid y+<1 Prism Layers"
+     ]
+    },
+    {
+     "direction": "T4.2 Severe Ill-Conditioning, Preconditioners & Solver-Parameter Surgery",
+     "categories": [
+      "kappa(A)>10^12 Saddle-Point, Indefinite & 2 GiB Matrix-Free PETSc PCSHELL"
+     ]
+    },
+    {
+     "direction": "T4.3 Inverse Forensics, Rare-Event UQ, Chaotic Data Assimilation & Scientific ML",
+     "categories": [
+      "Chaotic Sparse-Sensor Data Assimilation (LETKF) & Rare-Event Multi-Fidelity UQ"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Computational PDEs grouped by physical system and numerical method."
   },
   {
    "slug": "phy",
@@ -915,12 +1526,21 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Physics subjects",
+     "categories": [
+      "Condensed matter",
+      "Mathematical physics"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Physics by subject, including condensed matter and mathematical physics."
   },
   {
    "slug": "qnt",
@@ -951,6 +1571,101 @@
    "description": "",
    "paper": null,
    "examples": [],
+   "taxonomy": [
+    {
+     "direction": "Laser systems",
+     "categories": [
+      "Pulse selection, frequency doubling and compression"
+     ]
+    },
+    {
+     "direction": "Spectral and spatial measurement",
+     "categories": [
+      "Spectrum calibration and reconstruction",
+      "Photon counts and beam profiles"
+     ]
+    },
+    {
+     "direction": "Propagation and cavities",
+     "categories": [
+      "Wavefront and phase"
+     ]
+    },
+    {
+     "direction": "Timing and detection",
+     "categories": [
+      "Gated detection",
+      "Shutter and exposure timing"
+     ]
+    },
+    {
+     "direction": "Nonlinear optics",
+     "categories": [
+      "Walk-off, phase matching and cavity enhancement"
+     ]
+    },
+    {
+     "direction": "Oscillators, fibers and amplifiers",
+     "categories": [
+      "Coherent pulse buildup"
+     ]
+    },
+    {
+     "direction": "Noise and feedback",
+     "categories": [
+      "Balanced detection"
+     ]
+    },
+    {
+     "direction": "Dispersion and optical characterization",
+     "categories": [
+      "Terahertz and coherent Raman readout"
+     ]
+    },
+    {
+     "direction": "Ultrafast imaging",
+     "categories": [
+      "Microscopy and ranging",
+      "Electron diffraction"
+     ]
+    }
+   ],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   },
+   "scope": "Femtosecond lasers and ultrafast optics."
+  },
+  {
+   "slug": "pfe",
+   "code": "PFE",
+   "name": "Physics First Exam",
+   "area": "phys",
+   "shared": true,
+   "status": "In development",
+   "example": "Derive a pendulum’s period and check it against timing data",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
+   "slug": "astro",
+   "code": "ASTRO",
+   "name": "Astrophysics",
+   "area": "phys",
+   "shared": true,
+   "status": "In development",
+   "example": "Estimate an exoplanet’s orbital period from a star’s light curve",
+   "description": "",
+   "paper": null,
+   "examples": [],
    "taxonomy": [],
    "team": {
     "leads": [],
@@ -969,12 +1684,20 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Spectroscopy",
+     "categories": [
+      "XPS peak fitting and chemical assignment"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Analytical chemistry organized by instrument family."
   },
   {
    "slug": "wet",
@@ -987,12 +1710,68 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Weighing and dispensing",
+     "categories": [
+      "Powder dispensing"
+     ]
+    },
+    {
+     "direction": "Separation and dispersion",
+     "categories": [
+      "Centrifugation"
+     ]
+    },
+    {
+     "direction": "Gravimetric analysis",
+     "categories": [
+      "Staged drying"
+     ]
+    },
+    {
+     "direction": "Liquid-phase synthesis",
+     "categories": [
+      "Precipitation"
+     ]
+    },
+    {
+     "direction": "Kinetics",
+     "categories": [
+      "Chemical reactions"
+     ]
+    },
+    {
+     "direction": "Solid materials",
+     "categories": [
+      "Powders and sintering"
+     ]
+    },
+    {
+     "direction": "UV–visible analysis",
+     "categories": [
+      "Radical scavenging"
+     ]
+    },
+    {
+     "direction": "Liquid handling",
+     "categories": [
+      "Micropipetting"
+     ]
+    },
+    {
+     "direction": "Instrument handling",
+     "categories": [
+      "Thermal mixers"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Laboratory work grouped by measurement method, material handling and equipment."
   },
   {
    "slug": "tec",
@@ -1005,12 +1784,32 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Solution functionals",
+     "categories": [
+      "Dielectric response"
+     ]
+    },
+    {
+     "direction": "Double-layer capacitance",
+     "categories": [
+      "Salt identity"
+     ]
+    },
+    {
+     "direction": "Activity prediction",
+     "categories": [
+      "Salt identity"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Models of metal electrodes, solutions and their interfaces."
   },
   {
    "slug": "bio",
@@ -1023,12 +1822,30 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Research areas",
+     "categories": [
+      "Drug Discovery & Pharmacology",
+      "Cell & Developmental Biology",
+      "Synthetic Biology & Bioengineering"
+     ]
+    },
+    {
+     "direction": "Scientific workflows",
+     "categories": [
+      "Biological Interpretation",
+      "Validation & Reproducibility",
+      "Literature & Knowledge Synthesis"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Biology topics and scientific workflows form two independent classification axes."
   },
   {
    "slug": "eeg",
@@ -1046,7 +1863,8 @@
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Electroencephalography and the analysis of brain signals."
   },
   {
    "slug": "cell",
@@ -1077,12 +1895,53 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Brain and nervous system",
+     "categories": [
+      "Brain tumors"
+     ]
+    },
+    {
+     "direction": "Cardiovascular and chest",
+     "categories": [
+      "Coronary anatomy and stenosis",
+      "Lung cancer screening"
+     ]
+    },
+    {
+     "direction": "Abdomen and pelvis",
+     "categories": [
+      "Liver, pancreas and spleen",
+      "Obstetric ultrasound"
+     ]
+    },
+    {
+     "direction": "Bones and joints",
+     "categories": [
+      "Knee"
+     ]
+    },
+    {
+     "direction": "Specialist imaging",
+     "categories": [
+      "Retinal imaging",
+      "Head and neck tumors"
+     ]
+    },
+    {
+     "direction": "Image engineering",
+     "categories": [
+      "Image–report correspondence"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Clinical applications of medical imaging."
   },
   {
    "slug": "rt",
@@ -1100,7 +1959,8 @@
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Radiation therapy and treatment planning."
   },
   {
    "slug": "prt",
@@ -1131,12 +1991,99 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Disease biology and target strategy",
+     "categories": [
+      "Human genetics",
+      "Biomarkers and target priority"
+     ]
+    },
+    {
+     "direction": "Discovery and lead optimization",
+     "categories": [
+      "Molecular design",
+      "Developability"
+     ]
+    },
+    {
+     "direction": "Pharmacology and translation",
+     "categories": [
+      "Animal model evidence",
+      "Translational biomarkers"
+     ]
+    },
+    {
+     "direction": "Pharmacokinetics",
+     "categories": [
+      "Distribution",
+      "Systems pharmacology"
+     ]
+    },
+    {
+     "direction": "Nonclinical safety",
+     "categories": [
+      "Systemic toxicity",
+      "Organ toxicity"
+     ]
+    },
+    {
+     "direction": "Formulation and delivery",
+     "categories": [
+      "Material compatibility",
+      "Dissolution"
+     ]
+    },
+    {
+     "direction": "Process development",
+     "categories": [
+      "Route selection",
+      "Impurity clearance"
+     ]
+    },
+    {
+     "direction": "Product quality",
+     "categories": [
+      "Analytical methods",
+      "Microbial quality",
+      "Data review"
+     ]
+    },
+    {
+     "direction": "Clinical development",
+     "categories": [
+      "Statistical power",
+      "Data standards",
+      "Benefit and risk"
+     ]
+    },
+    {
+     "direction": "Manufacturing quality",
+     "categories": [
+      "Deviation investigations"
+     ]
+    },
+    {
+     "direction": "Regulatory affairs",
+     "categories": [
+      "Regulatory strategy",
+      "Evidence review"
+     ]
+    },
+    {
+     "direction": "Pharmacovigilance",
+     "categories": [
+      "Case reports",
+      "Real-world evidence"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Pharmaceutical research, development, quality and regulatory work across the product lifecycle."
   },
   {
    "slug": "hba",
@@ -1167,12 +2114,29 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Learning resources",
+     "categories": [
+      "Online Courses",
+      "Virtual Simulation Systems",
+      "Exercises, Test Items and Assessment Systems",
+      "Instructional Media Assets"
+     ]
+    },
+    {
+     "direction": "Learner stages",
+     "categories": [
+      "Lower secondary"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Educational resources grouped by format and learner stage."
   },
   {
    "slug": "paper",
@@ -1185,12 +2149,20 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Revision families",
+     "categories": [
+      "Manuscript consistency and build"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Revision work across successive rounds of a machine learning paper."
   },
   {
    "slug": "sle",
@@ -1293,12 +2265,75 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "China",
+     "categories": [
+      "Food and beverage",
+      "Consumer electronics",
+      "Biotechnology and medicines",
+      "Industrial automation",
+      "Real estate and construction",
+      "Aerospace and defense"
+     ]
+    },
+    {
+     "direction": "United States",
+     "categories": [
+      "Cloud and AI",
+      "Retail and e-commerce",
+      "Medical devices",
+      "Renewables and utilities",
+      "Payments and fintech",
+      "Agricultural technology"
+     ]
+    },
+    {
+     "direction": "Southeast Asia",
+     "categories": [
+      "Food processing",
+      "Digital finance",
+      "Industrial parks and data centers",
+      "Mining and nickel",
+      "Healthcare",
+      "Water and infrastructure"
+     ]
+    },
+    {
+     "direction": "Europe",
+     "categories": [
+      "Industrial automation",
+      "Food and dairy",
+      "Power grids",
+      "Banking and insurance",
+      "Software and IT",
+      "Retail and household products"
+     ]
+    },
+    {
+     "direction": "Latin America",
+     "categories": [
+      "Lithium and batteries",
+      "Agricultural exports",
+      "Banking",
+      "Aviation",
+      "Pulp and forestry",
+      "Auto parts"
+     ]
+    },
+    {
+     "direction": "Decision areas",
+     "categories": [
+      "Regulation and cross-border strategy"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Public company strategy grouped by region, sector and decision area."
   },
   {
    "slug": "or",
@@ -1326,6 +2361,32 @@
    "shared": false,
    "status": "In development",
    "example": "Score supplier bids against a tender's criteria",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [
+    {
+     "direction": "Tender documents",
+     "categories": [
+      "Tender questionnaire"
+     ]
+    }
+   ],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   },
+   "scope": "Bidder deliverables during tendering and before a construction contract is awarded."
+  },
+  {
+   "slug": "cecon",
+   "code": "CECON",
+   "name": "Computational Economics",
+   "area": "biz",
+   "shared": false,
+   "status": "In development",
+   "example": "Simulate how a change in bus fares affects demand across neighborhoods",
    "description": "",
    "paper": null,
    "examples": [],
@@ -1401,12 +2462,21 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Financial analysis",
+     "categories": [
+      "Market Analysis",
+      "Earnings Analysis"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Financial analysis grouped by purpose."
   },
   {
    "slug": "ifx",
@@ -1437,12 +2507,109 @@
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Protocol infrastructure",
+     "categories": [
+      "Execution performance",
+      "Gas and transaction pools"
+     ]
+    },
+    {
+     "direction": "Keys and identity",
+     "categories": [
+      "Threshold signatures",
+      "Signature implementation review"
+     ]
+    },
+    {
+     "direction": "Smart contracts",
+     "categories": [
+      "Proxies and upgrades",
+      "Solana and Move",
+      "NFT marketplaces"
+     ]
+    },
+    {
+     "direction": "Security and incident response",
+     "categories": [
+      "Regression testing",
+      "Incident response"
+     ]
+    },
+    {
+     "direction": "Scaling and infrastructure",
+     "categories": [
+      "Rollups",
+      "Bridge reconciliation"
+     ]
+    },
+    {
+     "direction": "On-chain analytics",
+     "categories": [
+      "Indexing",
+      "Holding distributions"
+     ]
+    },
+    {
+     "direction": "Markets and execution",
+     "categories": [
+      "Liquidity",
+      "Market making",
+      "Derivatives"
+     ]
+    },
+    {
+     "direction": "DeFi risk",
+     "categories": [
+      "Lending",
+      "Restaking",
+      "Insurance"
+     ]
+    },
+    {
+     "direction": "Payments and custody",
+     "categories": [
+      "Reconciliation",
+      "Merchant settlement",
+      "Issuance"
+     ]
+    },
+    {
+     "direction": "Accounting and treasury",
+     "categories": [
+      "Tax reporting",
+      "Audits"
+     ]
+    },
+    {
+     "direction": "Regulation and market access",
+     "categories": [
+      "Listing reviews",
+      "User agreements"
+     ]
+    },
+    {
+     "direction": "Compliance",
+     "categories": [
+      "Customer verification",
+      "Suspicious activity reporting"
+     ]
+    },
+    {
+     "direction": "Token economics and governance",
+     "categories": [
+      "Incentives",
+      "Governance risks"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "A catalogue of decentralized systems, markets, operations and governance."
   },
   {
    "slug": "pm",
@@ -1461,17 +2628,33 @@
     "members": [],
     "contributors": []
    }
+  },
+  {
+   "slug": "quant",
+   "code": "QUANT",
+   "name": "Quantitative Finance",
+   "area": "fin",
+   "shared": true,
+   "status": "In development",
+   "example": "Backtest a trading strategy with fees and compare it with a market index",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
   }
  ],
  "seeking": [],
  "rules": [
-  "Real expert work, not simple questions and answers",
-  "Clear value to a business or a field",
-  "Hard enough that today's best models fail",
-  "Clear inputs, expected output and goal",
-  "A checkable answer, plus the steps to reach it",
-  "Scored step by step, not only at the end",
-  "A scoring rubric with 30+ weighted items"
+  "The task comes from real expert work and has a clear purpose.",
+  "Current AI systems struggle to complete it.",
+  "The inputs, expected output and goal are explicit.",
+  "An expert can check both the steps and the result.",
+  "A rubric assigns weights to at least 30 criteria."
  ],
  "stats": {
   "plannedTasks": 6000,
