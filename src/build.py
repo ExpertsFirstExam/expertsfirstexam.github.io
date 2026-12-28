@@ -41,7 +41,7 @@ assert len({b['slug'] for b in data['benchmarks']}) == len(codes)
 # Only publish the reviewed taxonomy data.
 approved = {b['code']: b['taxonomy'] for b in data['benchmarks'] if b.get('scope')}
 digest = hashlib.sha256(json.dumps(approved, sort_keys=True).encode()).hexdigest()
-if digest != 'a6f6a33b3fac9ba2824a2d2b68fa82df535068198b76798100fa66ca9c039a6f':
+if digest != 'e422035a16ff7ce5d0a97cd5a2266479035fa7ecb1852860e6ee34c65cddae9d':
     raise ValueError(f"Review taxonomy changes before approving this digest: {digest}")
 public_keys = {'slug', 'code', 'name', 'area', 'shared', 'status', 'example', 'description',
                'paper', 'examples', 'taxonomy', 'team', 'scope'}

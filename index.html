@@ -1752,16 +1752,43 @@ const DATA = {
    "area": "earth",
    "shared": false,
    "status": "In development",
-   "example": "Identify where a street photograph was taken and explain the visual clues",
+   "example": "Use the lighthouse and shoreline in a photograph to pinpoint where the camera stood",
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Place identification & candidate generation",
+     "categories": [
+      "Multilingual street signs at intersections",
+      "Highway numbers, distances and exits",
+      "Terraced fields and valley settlements",
+      "Tree lines and mountain vegetation",
+      "Historical street views and urban redevelopment"
+     ]
+    },
+    {
+     "direction": "Spatial matching",
+     "categories": [
+      "Canal crossings on village roads",
+      "Overlapping bus routes and travel directions",
+      "Gaps in ridgelines and mountain passes"
+     ]
+    },
+    {
+     "direction": "Viewpoint inference",
+     "categories": [
+      "Lighthouse orientation and shoreline viewpoints",
+      "Distant landmarks framed by buildings"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Image geolocation asks where the camera was when a single outdoor photo was taken. Submit one pair of WGS84 coordinates (latitude and longitude)."
   },
   {
    "slug": "math",
