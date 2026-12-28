@@ -23,7 +23,7 @@
   {
    "id": "cloud",
    "name": "Cloud & Operations",
-   "desc": "Running cloud services and fixing them when they break."
+   "desc": "Cloud services, incident response and agent operations."
   },
   {
    "id": "sys",
@@ -58,7 +58,7 @@
   {
    "id": "earth",
    "name": "Earth & Space",
-   "desc": "Satellites, remote sensing and maps of the Earth."
+   "desc": "Satellite systems, remote sensing, geographic information and visual geolocation."
   },
   {
    "id": "math",
@@ -78,12 +78,12 @@
   {
    "id": "life",
    "name": "Biology & Neuroscience",
-   "desc": "Biology, cell dynamics and brain signals."
+   "desc": "Biology, cell dynamics, computational models of cells and brain signals."
   },
   {
    "id": "med",
    "name": "Medicine",
-   "desc": "Medical imaging, and radiation and proton therapy."
+   "desc": "Medical imaging, radiation therapy and proton therapy."
   },
   {
    "id": "pharma",
@@ -93,7 +93,7 @@
   {
    "id": "edu",
    "name": "Research & Education",
-   "desc": "Teaching, education research, academic competitions, science questions and paper revision."
+   "desc": "Teaching, learning resources, academic competitions, science questions and paper revision."
   },
   {
    "id": "office",
@@ -102,8 +102,8 @@
   },
   {
    "id": "biz",
-   "name": "Business & Economics",
-   "desc": "Business strategy, economic models and simulations, operations research, bidding, consulting and negotiation."
+   "name": "Business, Economics & Law",
+   "desc": "Business strategy, economic modeling, operations research, tendering, contracts and negotiation."
   },
   {
    "id": "fin",
@@ -155,7 +155,7 @@
    "area": "ai",
    "shared": false,
    "status": "In development",
-   "example": "Predict the next frames of a physical scene",
+   "example": "Infer a pendulum’s starting state from video and predict how a stack moves after impact",
    "description": "",
    "paper": null,
    "examples": [],
@@ -172,7 +172,7 @@
     "members": [],
     "contributors": []
    },
-   "scope": "Physical scenes involving motion, contact and collisions."
+   "scope": "Predict how a physical scene evolves from its observed starting state. Evaluation checks motion, impact timing and momentum transfer throughout the sequence."
   },
   {
    "slug": "rsi",
@@ -235,69 +235,69 @@
    "area": "sec",
    "shared": false,
    "status": "In development",
-   "example": "Find a prompt-injection path in an agent workflow",
+   "example": "Check whether an agent verifies delegated approval before acting on a request",
    "description": "",
    "paper": null,
    "examples": [],
    "taxonomy": [
     {
-     "direction": "Enterprise RAG, Multimodal Forensics & Decision Support",
+     "direction": "Evidence and retrieval",
      "categories": [
-      "Cross-Modal Document Forensics & Render Verification"
+      "Document forensics"
      ]
     },
     {
-     "direction": "Enterprise Comms, Support Tickets & Approval Flows",
+     "direction": "Communication and approvals",
      "categories": [
-      "Approval Workflows, Delegation & Automation Triggers"
+      "Delegated Approval"
      ]
     },
     {
-     "direction": "Spreadsheets, Transactional DB & ETL Pipelines",
+     "direction": "Data workflows",
      "categories": [
-      "Cloud Storage Policy & ETL Pipeline Anti-Poisoning"
+      "Data Pipeline"
      ]
     },
     {
-     "direction": "Transactions, Finance & Commercial Governance",
+     "direction": "Commercial operations",
      "categories": [
-      "Accounting, FP&A Modeling & Financial Audit"
+      "Accounting and Finance"
      ]
     },
     {
-     "direction": "Enterprise Core Systems: CRM, ERP, HR & Legal GRC",
+     "direction": "Enterprise systems",
      "categories": [
-      "HR Operations, Compensation Equity & Offboarding"
+      "Human Resources and Payroll"
      ]
     },
     {
-     "direction": "Software Engineering, Repositories & Build Supply Chain",
+     "direction": "Software delivery",
      "categories": [
-      "Dependencies, Opaque Binaries (.pyc/ELF) & Build Supply Chain"
+      "Dependencies and Builds"
      ]
     },
     {
-     "direction": "OS Terminal, Containers & Cloud Infrastructure",
+     "direction": "Cloud infrastructure",
      "categories": [
-      "Containers, Kubernetes Orchestration & Cluster Secrets"
+      "Container Orchestration"
      ]
     },
     {
-     "direction": "Identity, Least-Privilege IAM & Secrets Management",
+     "direction": "Identity and access",
      "categories": [
-      "Secret Vaults, Zero-Downtime Rotation & Leak Containment"
+      "Key management"
      ]
     },
     {
-     "direction": "Multi-Agent Orchestration, Delegation & MCP Ecosystem",
+     "direction": "Agent delegation",
      "categories": [
-      "Sub-Agent Privilege Attenuation, Receipt Verification & Containment"
+      "Sub-agent delegation"
      ]
     },
     {
-     "direction": "SecOps, AI Supply Chain & Regulated High-Impact Services",
+     "direction": "Security operations",
      "categories": [
-      "AI Model, Fine-Tuning Dataset & Evaluation Supply Chain"
+      "Model and evaluation assets"
      ]
     }
    ],
@@ -306,7 +306,7 @@
     "members": [],
     "contributors": []
    },
-   "scope": "Security responsibilities across enterprise data, tools, infrastructure and agent interactions."
+   "scope": "Evaluate how agents handle trust, permissions and evidence across enterprise workflows."
   },
   {
    "slug": "vuln",
@@ -551,16 +551,42 @@
    "area": "cloud",
    "shared": true,
    "status": "In development",
-   "example": "Recover a misconfigured cloud deployment",
+   "example": "Reconcile conflicting network requirements in a cloud deployment configuration",
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Semantic conflicts",
+     "categories": [
+      "VPC",
+      "Route 53",
+      "Lambda"
+     ]
+    },
+    {
+     "direction": "Ambiguous intent",
+     "categories": [
+      "EC2",
+      "DynamoDB",
+      "S3"
+     ]
+    },
+    {
+     "direction": "Execution conflicts",
+     "categories": [
+      "API Gateway",
+      "AWS Backup",
+      "EventBridge"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Resolve conflicting requirements, ambiguous requests and execution problems in cloud infrastructure tasks."
   },
   {
    "slug": "ogym",
@@ -569,16 +595,30 @@
    "area": "cloud",
    "shared": true,
    "status": "In development",
-   "example": "Complete a multi-tool operations task",
+   "example": "Follow a speaker’s revised instructions through interruptions and distorted audio",
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Interaction",
+     "categories": [
+      "Changes in intent"
+     ]
+    },
+    {
+     "direction": "Perception",
+     "categories": [
+      "Visual degradation"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Interpret changing instructions and ambiguous references in conversations with audio or visual distractions."
   },
   {
    "slug": "os",
@@ -605,16 +645,30 @@
    "area": "sys",
    "shared": false,
    "status": "In development",
-   "example": "Restore a failed storage-cluster node",
+   "example": "Diagnose a failed training restart and determine which checkpoint can be restored",
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Distributed training",
+     "categories": [
+      "Gradient correctness with parameter sharding"
+     ]
+    },
+    {
+     "direction": "Checkpoint storage",
+     "categories": [
+      "Recovery and retention policies"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Infrastructure for large language models, from distributed training and scheduling to reliable recovery."
   },
   {
    "slug": "rdma",
@@ -790,7 +844,7 @@
   {
    "slug": "fpga",
    "code": "FPGA",
-   "name": "GPU, FPGA & Hardware",
+   "name": "GPU, FPGA & Chip Design",
    "area": "hw",
    "shared": false,
    "status": "In development",
@@ -909,13 +963,13 @@
    }
   },
   {
-   "slug": "rob",
-   "code": "ROB",
-   "name": "Embodied AI & Robotics",
-   "area": "rob",
-   "shared": false,
+   "slug": "pcb",
+   "code": "PCB",
+   "name": "Printed Circuit Board (PCB) Design",
+   "area": "hw",
+   "shared": true,
    "status": "In development",
-   "example": "Write a pick-and-place routine for a new part",
+   "example": "Review a PCB layout for routing and clearance issues",
    "description": "",
    "paper": null,
    "examples": [],
@@ -927,22 +981,83 @@
    }
   },
   {
+   "slug": "rob",
+   "code": "ROB",
+   "name": "Embodied AI & Robotics",
+   "area": "rob",
+   "shared": false,
+   "status": "In development",
+   "example": "Write a robot control policy that picks up a moving object from a conveyor",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [
+    {
+     "direction": "Moving targets",
+     "categories": [
+      "Interception on a conveyor",
+      "Pickup from a rotating platform"
+     ]
+    },
+    {
+     "direction": "Workspace constraints",
+     "categories": [
+      "Maintaining alignment while avoiding obstacles"
+     ]
+    },
+    {
+     "direction": "Human–robot collaboration",
+     "categories": [
+      "Tool handover after load confirmation"
+     ]
+    },
+    {
+     "direction": "Contact and load",
+     "categories": [
+      "Slip detection and grip stabilization",
+      "Constant-force wiping across surfaces"
+     ]
+    },
+    {
+     "direction": "Combined interactions",
+     "categories": [
+      "Moving targets with temporary occlusion"
+     ]
+    }
+   ],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   },
+   "scope": "Control policies for manipulation when objects move, people collaborate or contact conditions change."
+  },
+  {
    "slug": "rbt",
    "code": "RBT",
    "name": "Robotics (Embodied First Exam)",
    "area": "rob",
    "shared": false,
    "status": "In development",
-   "example": "Pack mixed items into a box with a robot arm",
+   "example": "Select and move an object according to a spoken instruction and its position relative to other objects",
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Robot capabilities",
+     "categories": [
+      "Instruction following",
+      "Spatial reasoning"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Evaluate how robots interpret instructions and carry out physical tasks in varied settings."
   },
   {
    "slug": "fpv",
@@ -1061,7 +1176,7 @@
    "area": "eng",
    "shared": false,
    "status": "In development",
-   "example": "Design room treatment to meet a reverb target",
+   "example": "Recognize a sequence of hand gestures from an acoustic signal",
    "description": "",
    "paper": null,
    "examples": [],
@@ -1090,7 +1205,7 @@
     "members": [],
     "contributors": []
    },
-   "scope": "Acoustic sensing in everyday settings."
+   "scope": "Identify events in acoustic signals and estimate when and where they occur."
   },
   {
    "slug": "ndt",
@@ -1193,15 +1308,22 @@
    "area": "arch",
    "shared": false,
    "status": "In development",
-   "example": "Check a floor plan against fire-exit rules",
-   "description": "",
+   "example": "Check a façade submission for missing drawings and supporting documents before approval",
+   "description": "Prepare and review drawings and supporting documents for construction projects across building disciplines.",
    "paper": null,
    "examples": [],
    "taxonomy": [
     {
+     "direction": "Tendering",
+     "categories": [
+      "T02 · Revised quotation",
+      "T03 · Tender questionnaire"
+     ]
+    },
+    {
      "direction": "Design documentation",
      "categories": [
-      "Detailed design schedules"
+      "D03 · Detailed schedule"
      ]
     }
    ],
@@ -1210,7 +1332,7 @@
     "members": [],
     "contributors": []
    },
-   "scope": "Architectural deliverables in construction projects."
+   "scope": "Construction work organized by deliverable. Tendering includes cost estimation, with design submissions and fabrication documents handled in later stages."
   },
   {
    "slug": "cost",
@@ -1219,24 +1341,16 @@
    "area": "arch",
    "shared": false,
    "status": "In development",
-   "example": "Estimate a building's cost from its drawings",
-   "description": "",
+   "example": "Revise a contractor’s cost estimate after the tender drawings change",
+   "description": "Prepare and revise estimates as part of the contractor’s tender submission.",
    "paper": null,
    "examples": [],
-   "taxonomy": [
-    {
-     "direction": "Revised quotation",
-     "categories": [
-      "Revision register"
-     ]
-    }
-   ],
+   "taxonomy": [],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   },
-   "scope": "Construction cost estimates during tendering."
+   }
   },
   {
    "slug": "geo",
@@ -1351,6 +1465,24 @@
     "contributors": []
    },
    "scope": "Spatial analysis, remote sensing technologies and Earth system applications."
+  },
+  {
+   "slug": "gloc",
+   "code": "GLOC",
+   "name": "Visual Geolocation",
+   "area": "earth",
+   "shared": false,
+   "status": "In development",
+   "example": "Identify where a street photograph was taken and explain the visual clues",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
   },
   {
    "slug": "math",
@@ -1567,7 +1699,7 @@
    "area": "phys",
    "shared": false,
    "status": "In development",
-   "example": "Align a beam path and verify focus quality",
+   "example": "Use beam and pulse measurements to check the alignment of a femtosecond laser",
    "description": "",
    "paper": null,
    "examples": [],
@@ -1635,7 +1767,7 @@
     "members": [],
     "contributors": []
    },
-   "scope": "Femtosecond lasers and ultrafast optics."
+   "scope": "The first release focuses on femtosecond laser systems, optical alignment and pulse measurement."
   },
   {
    "slug": "pfe",
@@ -1854,8 +1986,8 @@
    "area": "life",
    "shared": false,
    "status": "In development",
-   "example": "Clean an EEG recording and flag seizure events",
-   "description": "",
+   "example": "Mark the start and end of each seizure in an EEG recording, total the durations and check the EDF metadata",
+   "description": "Signal cleaning is a preparation step. Scoring measures seizure detection, onset and end times, total duration and EDF metadata checks.",
    "paper": null,
    "examples": [],
    "taxonomy": [],
@@ -1864,7 +1996,7 @@
     "members": [],
     "contributors": []
    },
-   "scope": "Electroencephalography and the analysis of brain signals."
+   "scope": "Locate seizure intervals in EEG recordings and check the event summary against the recording metadata."
   },
   {
    "slug": "cell",
@@ -1885,13 +2017,31 @@
    }
   },
   {
+   "slug": "ccb",
+   "code": "CCB",
+   "name": "Computational Cell Biology",
+   "area": "life",
+   "shared": true,
+   "status": "In development",
+   "example": "Compare cell populations in two single-cell datasets and explain the differences",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
    "slug": "med",
    "code": "MED",
    "name": "Medical Imaging",
    "area": "med",
    "shared": false,
    "status": "In development",
-   "example": "Segment a tumor and report its volume",
+   "example": "Compare a radiology report with the source images and flag discrepancies",
    "description": "",
    "paper": null,
    "examples": [],
@@ -1941,7 +2091,7 @@
     "members": [],
     "contributors": []
    },
-   "scope": "Clinical applications of medical imaging."
+   "scope": "Interpret clinical images and check reports against visual evidence. Tasks that produce radiotherapy contours or dose reviews belong to Radiation Therapy."
   },
   {
    "slug": "rt",
@@ -1950,7 +2100,7 @@
    "area": "med",
    "shared": false,
    "status": "In development",
-   "example": "Draft a treatment plan within dose limits",
+   "example": "Check the dose metrics in an existing radiotherapy plan against its clinical goals",
    "description": "",
    "paper": null,
    "examples": [],
@@ -1960,7 +2110,7 @@
     "members": [],
     "contributors": []
    },
-   "scope": "Radiation therapy and treatment planning."
+   "scope": "The first release focuses on verifying existing plans and reviewing treatment contours."
   },
   {
    "slug": "prt",
@@ -2092,25 +2242,63 @@
    "area": "pharma",
    "shared": false,
    "status": "In development",
-   "example": "Size the market for a new medical device",
+   "example": "Forecast demand for a treatment from patient eligibility and persistence data",
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Patient forecasting",
+     "categories": [
+      "Prevalence and the diagnostic funnel"
+     ]
+    },
+    {
+     "direction": "Capacity and supply",
+     "categories": [
+      "Advanced therapy capacity"
+     ]
+    },
+    {
+     "direction": "Competition",
+     "categories": [
+      "Market share and launch curves"
+     ]
+    },
+    {
+     "direction": "Pricing and access",
+     "categories": [
+      "International pricing and health technology assessment"
+     ]
+    },
+    {
+     "direction": "Research and investment",
+     "categories": [
+      "Pipeline valuation and portfolio analysis"
+     ]
+    },
+    {
+     "direction": "Commercial forecasting",
+     "categories": [
+      "Demand conversion and trend forecasting"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Analyze patient demand, market access, competition and the business operations of healthcare companies."
   },
   {
    "slug": "edr",
    "code": "EDR",
-   "name": "Education Research",
+   "name": "Educational Resource Development",
    "area": "edu",
    "shared": false,
    "status": "In development",
-   "example": "Analyze a classroom study's learning gains",
+   "example": "Create a lower-secondary lesson with visual materials and exercises that check understanding",
    "description": "",
    "paper": null,
    "examples": [],
@@ -2136,7 +2324,7 @@
     "members": [],
     "contributors": []
    },
-   "scope": "Educational resources grouped by format and learner stage."
+   "scope": "Design learning resources for the intended learners and evaluate how well the materials support the learning objectives."
   },
   {
    "slug": "paper",
@@ -2145,15 +2333,15 @@
    "area": "edu",
    "shared": false,
    "status": "In development",
-   "example": "Revise a paper draft to answer reviewers' comments",
+   "example": "Reconcile the figures and text in a machine learning paper after a second round of review",
    "description": "",
    "paper": null,
    "examples": [],
    "taxonomy": [
     {
-     "direction": "Revision families",
+     "direction": "Revision type",
      "categories": [
-      "Manuscript consistency and build"
+      "PR4 · Manuscript consistency and build"
      ]
     }
    ],
@@ -2162,7 +2350,7 @@
     "members": [],
     "contributors": []
    },
-   "scope": "Revision work across successive rounds of a machine learning paper."
+   "scope": "Machine learning papers can go through several review rounds. PR6 records that workflow alongside the revision type. Each round is tracked separately within a single task."
   },
   {
    "slug": "sle",
@@ -2225,16 +2413,47 @@
    "area": "office",
    "shared": false,
    "status": "In development",
-   "example": "Turn meeting notes into a shared project plan with deadlines",
+   "example": "Coordinate a delivery change with the warehouse and carrier, then reconcile the order and dispatch records",
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Occupation",
+     "categories": [
+      "Business and financial operations",
+      "Architecture and engineering",
+      "Education, training and library services",
+      "Office and administrative support"
+     ]
+    },
+    {
+     "direction": "Primary skill",
+     "categories": [
+      "Verifying information",
+      "Adjusting plans"
+     ]
+    },
+    {
+     "direction": "Collaboration",
+     "categories": [
+      "Two-way communication",
+      "Coordination across multiple parties"
+     ]
+    },
+    {
+     "direction": "Timing",
+     "categories": [
+      "Multi-round handoffs"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Workplace tasks are organized by occupation, primary skill, collaboration pattern and timing."
   },
   {
    "slug": "workbuddy",
@@ -2360,24 +2579,16 @@
    "area": "biz",
    "shared": false,
    "status": "In development",
-   "example": "Score supplier bids against a tender's criteria",
-   "description": "",
+   "example": "Compile a bidder’s list of clarification questions from the tender documents",
+   "description": "Prepare a contractor’s tender submission by reconciling cost estimates with the proposed construction work.",
    "paper": null,
    "examples": [],
-   "taxonomy": [
-    {
-     "direction": "Tender documents",
-     "categories": [
-      "Tender questionnaire"
-     ]
-    }
-   ],
+   "taxonomy": [],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   },
-   "scope": "Bidder deliverables during tendering and before a construction contract is awarded."
+   }
   },
   {
    "slug": "cecon",
@@ -2386,16 +2597,24 @@
    "area": "biz",
    "shared": false,
    "status": "In development",
-   "example": "Simulate how a change in bus fares affects demand across neighborhoods",
+   "example": "Compare two procurement rules under a fixed budget",
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Algorithmic mechanism design",
+     "categories": [
+      "Budget-feasible submodular procurement"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Analyze allocation rules and incentives under budget or fairness constraints."
   },
   {
    "slug": "econ",
@@ -2404,16 +2623,25 @@
    "area": "biz",
    "shared": true,
    "status": "In development",
-   "example": "Estimate the effect of a policy change",
+   "example": "Estimate how a household’s spending would change under a different borrowing constraint",
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Counterfactual economic reasoning",
+     "categories": [
+      "Households",
+      "Public finance"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
-   }
+   },
+   "scope": "Compare economic outcomes under alternative assumptions about choices, policies and constraints."
   },
   {
    "slug": "consult",
@@ -2452,13 +2680,31 @@
    }
   },
   {
+   "slug": "law",
+   "code": "LAW",
+   "name": "Law",
+   "area": "biz",
+   "shared": false,
+   "status": "In development",
+   "example": "Compare two versions of a contract and summarize the changes to each party’s obligations",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   }
+  },
+  {
    "slug": "fcu",
    "code": "FCU",
    "name": "Financial Computer Use",
    "area": "fin",
    "shared": false,
    "status": "In development",
-   "example": "Build a cash-flow report inside a trading terminal",
+   "example": "Use a spreadsheet to test whether projected free cash flow can fund a share repurchase plan",
    "description": "",
    "paper": null,
    "examples": [],
@@ -2476,7 +2722,7 @@
     "members": [],
     "contributors": []
    },
-   "scope": "Financial analysis grouped by purpose."
+   "scope": "Reconcile financial disclosures and build a checkable workbook that separates reported figures from assumptions and projections."
   },
   {
    "slug": "ifx",

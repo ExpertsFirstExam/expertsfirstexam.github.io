@@ -7,6 +7,8 @@ const arrow=ic('M4 12h16m-6-6 6 6-6 6'),ext=ic('M5 19 19 5M6 5h13v13',16),back=i
 const logo=`<a class="logo" href="#/" aria-label="Experts’ First Exam home"><svg width="35" height="32" viewBox="0 0 35 32" aria-hidden="true"><path fill="var(--blue)" d="M7 2h27l-6 7H1zm0 10h23l-6 7H1zm0 10h27l-6 7H1z"/></svg>EFE</a>`;
 const nav=[['domains','Domains'],['taxonomy','Taxonomies'],['how','How it works'],['leaderboard','Leaderboard']];
 const root=document.querySelector('#root'),$=x=>document.querySelector(x),$$=x=>[...document.querySelectorAll(x)];
+const relatedTaxonomy={tender:'arch',cost:'arch'};
+const relatedDomains=b=>B.filter(x=>relatedTaxonomy[x.slug]===b.slug);
 const dlink=b=>'#/d/'+b.slug, tlink=b=>'#/taxonomy/'+b.slug;
 const kind=b=>b.shared?'<span class="joint">Joint</span>':'Core';
 const btn=(url,label,cls='',icon=arrow)=>`<a class="btn ${cls}" href="${url}" ${url.startsWith('https:')?'target="_blank" rel="noopener"':''}>${label}${icon}</a>`;
@@ -115,7 +117,7 @@ function directory(t,id){
 }
 function grid(){
  const t=onlyTax,all=t?T:B,f=filters;
- const visible=all.filter(b=>(!f.area||b.area===f.area)&&(t||f.type==='All'||f.type===(b.shared?'Joint':'Core'))&&matches([b.name,b.code,byField(b.area).name,t?b.scope:b.example,...(t?b.taxonomy.flatMap(g=>[g.direction,...g.categories]):[])].join(' '),f.query));
+ const visible=all.filter(b=>(!f.area||b.area===f.area)&&(t||f.type==='All'||f.type===(b.shared?'Joint':'Core'))&&matches([b.name,b.code,byField(b.area).name,...(t?relatedDomains(b).flatMap(x=>[x.name,x.code]):[]),t?b.scope:b.example,...(t?b.taxonomy.flatMap(g=>[g.direction,...g.categories]):[])].join(' '),f.query));
  return `<div class="result">${t?`${visible.length} ${visible.length===1?'taxonomy':'taxonomies'}`:`${visible.length} of ${all.length} domains`} ${f.area||f.type!=='All'||f.query?'<button data-do="reset" class="link">Clear filters</button>':''}</div>`+
  (visible.length?A.map(a=>{
  const bs=visible.filter(b=>b.area===a.id);
@@ -141,17 +143,21 @@ function heading(b,t){
  <h1>${esc(b.name)}</h1>${t||b.description||b.taxonomy.length?`<p>${esc(t?b.scope:b.description||b.scope)}</p>`:''}</div>`
 }
 function detail(b){
- const has=!!b.scope;
+ const has=!!b.scope,related=BY[relatedTaxonomy[b.slug]];
  return heading(b,false)+`<div class="duo"><section class="sample">${mono('Illustrative task')}<h2>${esc(b.example)}</h2><a href="#/how" class="link">How scoring works ${arrow}</a></section>
  <section class="sample">${mono('Taxonomy')}
- ${has?`<h2>${b.taxonomy.length?'Topics':'Domain scope'}</h2><p>${b.taxonomy.length?b.taxonomy.slice(0,3).map(g=>esc(g.direction)).join(' · '):esc(b.scope)}</p>${btn(tlink(b),'View taxonomy','primary')}`:`<h2>In development</h2><p>We’re looking for experts to help define the scope of this domain.</p>${btn('#/contribute','Get involved','secondary')}`}</section></div>
+ ${has?`<h2>${b.taxonomy.length?'Topics':'Domain scope'}</h2><p>${b.taxonomy.length?b.taxonomy.slice(0,3).map(g=>esc(g.direction)).join(' · '):esc(b.scope)}</p>${btn(tlink(b),'View taxonomy','primary')}`
+ :related?`<h2>Construction workflows</h2><p>Cost estimates form part of a contractor’s bid. The construction taxonomy groups the work by deliverable.</p>${btn(tlink(related),'View related taxonomy','primary')}`
+ :`<h2>In development</h2><p>We’re looking for experts to help define the scope of this domain.</p>${btn('#/contribute','Get involved','secondary')}`}</section></div>
  <div class="notice"><div><b>Paper</b><span>In preparation</span></div><div><b>Team and contributors</b><span>To be announced</span></div>${btn('#/contribute','Propose a task','ink',ext)}</div>`+paging(b,B,dlink)
 }
 let currentTax;
 function taxonomy(b){
+ const others=relatedDomains(b);
+ const links=others.length?`<div class="buttons related">${others.map(x=>btn(dlink(x),esc(x.name),'secondary',arrow)).join('')}</div>`:'';
  if(!b.taxonomy.length)return heading(b,true)+`<section class="sample">${mono('Illustrative task')}<h2>${esc(b.example)}</h2>${btn(dlink(b),'Domain overview','secondary')}</section>`+paging(b,T,tlink);
  currentTax=b;
- return heading(b,true)+`<div class="row taxhead"><h2>Taxonomy</h2><a class="link" href="${dlink(b)}">Domain overview ${arrow}</a></div>
+ return heading(b,true)+links+`<div class="row taxhead"><h2>Taxonomy</h2><a class="link" href="${dlink(b)}">Domain overview ${arrow}</a></div>
  <div class="filters taxfilter">${search('Search topics')}<button data-do="expand" class="btn secondary">Expand all</button><button data-do="print" class="icon" aria-label="Print taxonomy" title="Print taxonomy">${ic('M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zm11-3h1')}</button></div>
  <div id="branches">${branches(b,'')}</div>`+paging(b,T,tlink)
 }
@@ -190,7 +196,10 @@ function render(){
  else if((route==='domains'||route==='taxonomy')&&(!slug||route==='domains'&&byField(slug))){
   page=directory(route==='taxonomy',slug);title=route==='domains'?'Domains':'Taxonomies'
  }else if((route==='d'||route==='b')&&b){page=detail(b);title=b.name;active='domains'}
- else if(route==='taxonomy'&&b?.scope){page=taxonomy(b);title=b.name+' taxonomy'}
+ else if(route==='taxonomy'&&b&&relatedTaxonomy[b.slug]){
+  const owner=BY[relatedTaxonomy[b.slug]];
+  page=taxonomy(owner);title=owner.name+' taxonomy'
+ }else if(route==='taxonomy'&&b?.scope){page=taxonomy(b);title=b.name+' taxonomy'}
  else if(route==='how'){page=how();title='How it works'}
  else if(route==='leaderboard'){page=release();title='Leaderboard'}
  else if(route==='contribute'){page=contribute();title='Contribute'}

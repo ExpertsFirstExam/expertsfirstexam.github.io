@@ -143,6 +143,7 @@ a.meta{color:var(--blue);font-weight:500}
 .paging a{max-width:48%;overflow-wrap:anywhere}
 .paging a+a{text-align:right}
 .taxhead{margin:12px 0 22px}
+.related{margin:0 0 32px}.related .btn{max-width:100%;height:auto;min-height:42px;padding:10px 14px}
 .taxfilter{border-bottom:none}
 .taxfilter .search{max-width:540px;margin-right:auto}
 details{border-bottom:1px solid var(--line)}
@@ -217,7 +218,7 @@ details li{background:var(--card);padding:13px 16px;border-radius:8px;border:1px
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{
  :root,:root[data-theme]{--ink:black;--paper:white;--card:white;--line:#ccc;--text:#222;--blue:#2938af}
- header,footer,.filters,.back,.taxhead a,.paging,summary svg,.art,.skip{display:none!important}
+ header,footer,.filters,.back,.related,.taxhead a,.paging,summary svg,.art,.skip{display:none!important}
  .wrap{width:100%}.intro{padding:0}.domain h1{font-size:30px}.ident{margin:0}
  summary{padding:10px 0;break-after:avoid}details ul{margin:0 0 12px}li{break-inside:avoid}
 }
