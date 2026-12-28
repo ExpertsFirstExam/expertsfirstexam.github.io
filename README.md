@@ -1,6 +1,6 @@
 # Experts’ First Exam
 
-The [website](https://expertsfirstexam.github.io/) describes the EFE benchmark, its 88 domains in 22 fields and its scoring method. The public catalogue includes 58 core and 30 joint domains.
+The [website](https://expertsfirstexam.github.io/) describes the EFE benchmark, its 89 domains in 22 fields and its scoring method. The public catalogue includes 59 core and 30 joint domains.
 
 ## Browse the benchmark
 

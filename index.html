@@ -7,7 +7,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#fafafa">
 <title>Experts’ First Exam</title>
-<meta name="description" content="Experts’ First Exam (EFE) tests whether AI agents can finish real work done by human experts, across 88 domains in 22 fields.">
+<meta name="description" content="Experts’ First Exam (EFE) tests whether AI agents can finish real work done by human experts, across 89 domains in 22 fields.">
 <meta property="og:title" content="Experts’ First Exam">
 <meta property="og:description" content="We test whether AI agents can finish real work done by human experts.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%233f4be8' d='M8 2h24l-5 7H3zm0 10h20l-5 7H3zm0 10h24l-5 7H3z'/%3E%3C/svg%3E">
@@ -358,7 +358,7 @@ const DATA = {
   {
    "id": "med",
    "name": "Medicine",
-   "desc": "Medical imaging, radiation therapy and proton therapy."
+   "desc": "Medical image interpretation and formation, radiation therapy and proton therapy."
   },
   {
    "id": "pharma",
@@ -2312,11 +2312,11 @@ const DATA = {
   {
    "slug": "med",
    "code": "MED",
-   "name": "Medical Imaging",
+   "name": "Medical Image Interpretation",
    "area": "med",
    "shared": false,
    "status": "In development",
-   "example": "Compare a radiology report with the source images and flag discrepancies",
+   "example": "Outline the heart chambers on an existing cardiac MRI and check the measurements against the report",
    "description": "",
    "paper": null,
    "examples": [],
@@ -2350,12 +2350,11 @@ const DATA = {
     {
      "direction": "Specialist imaging",
      "categories": [
-      "Retinal imaging",
-      "Head and neck tumors"
+      "Retinal imaging"
      ]
     },
     {
-     "direction": "Image engineering",
+     "direction": "Image and report review",
      "categories": [
       "Image–report correspondence"
      ]
@@ -2366,7 +2365,26 @@ const DATA = {
     "members": [],
     "contributors": []
    },
-   "scope": "Interpret clinical images and check reports against visual evidence. Tasks that produce radiotherapy contours or dose reviews belong to Radiation Therapy."
+   "scope": "Read existing scans to identify findings, measure anatomy and check whether a report matches the images."
+  },
+  {
+   "slug": "mif",
+   "code": "MIF",
+   "name": "Medical Image Formation",
+   "area": "med",
+   "shared": false,
+   "status": "In development",
+   "example": "Reconstruct a scan from undersampled MRI data and compare it with a reference image",
+   "description": "",
+   "paper": null,
+   "examples": [],
+   "taxonomy": [],
+   "team": {
+    "leads": [],
+    "members": [],
+    "contributors": []
+   },
+   "scope": "Turn raw scanner measurements into medical images and evaluate the quality of the result."
   },
   {
    "slug": "rt",
@@ -2379,13 +2397,53 @@ const DATA = {
    "description": "",
    "paper": null,
    "examples": [],
-   "taxonomy": [],
+   "taxonomy": [
+    {
+     "direction": "Simulation and imaging",
+     "categories": [
+      "Deformable registration quality assessment",
+      "DICOM-RT data and structure set integrity"
+     ]
+    },
+    {
+     "direction": "Target delineation",
+     "categories": [
+      "Elective nodal clinical target volumes in the head and neck",
+      "Gross tumor volumes in head and neck lymph nodes",
+      "Primary tumor volumes in the head and neck"
+     ]
+    },
+    {
+     "direction": "Organs at risk",
+     "categories": [
+      "Head and neck organ contours"
+     ]
+    },
+    {
+     "direction": "Quality assurance",
+     "categories": [
+      "Contour review"
+     ]
+    },
+    {
+     "direction": "Plan evaluation",
+     "categories": [
+      "Dose–volume histograms and clinical goals"
+     ]
+    },
+    {
+     "direction": "Adaptive radiotherapy",
+     "categories": [
+      "Updating target contours during treatment"
+     ]
+    }
+   ],
    "team": {
     "leads": [],
     "members": [],
     "contributors": []
    },
-   "scope": "The first release focuses on verifying existing plans and reviewing treatment contours."
+   "scope": "Evaluate treatment contours and check whether an existing radiotherapy plan meets its dose goals."
   },
   {
    "slug": "prt",
