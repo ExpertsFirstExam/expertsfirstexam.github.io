@@ -121,6 +121,10 @@ footer b{font-weight:600}
 .intro{padding:62px 0 34px;position:relative}
 .intro h1{margin:18px 0}
 .intro p{max-width:720px}
+.taxonomy-note{display:flex;align-items:flex-start;gap:7px;width:fit-content;max-width:100%;margin-top:16px;padding:8px 12px;border-radius:8px;background:var(--wash);color:var(--text);font-size:13px;line-height:1.5}
+.taxonomy-note svg{margin-top:1px;color:var(--blue)}
+.taxonomy-note span{text-wrap:balance}
+.taxonomy-note strong{font-weight:600;color:var(--blue);white-space:nowrap}
 .filters{padding:14px 0;border-block:1px solid var(--line);background:var(--paper)}
 .search,.fsel,.toggle{background:var(--card);border:1px solid var(--line);border-radius:10px;height:46px}
 .search{padding:0 14px;color:var(--muted);min-width:0;flex:1}
@@ -3383,7 +3387,8 @@ function bindPlot(){
 }
 const search=(placeholder,val='')=>`<label class="search">${glass}<input type="search" aria-label="${placeholder}" placeholder="${placeholder}" value="${esc(val)}" autocomplete="off"></label>`;
 const navBack=(url,l)=>`<a href="${url}" class="back">${back}${l}</a>`;
-const intro=(l,title,body)=>`<div class="intro">${mono(l)}<h1>${title}</h1><p>${body}</p></div>`;
+const taxonomyNote=`<div class="taxonomy-note" role="note">${ic('M12 21a9 9 0 1 0 0-18 9 9 0 1 0 0 18M12 11v5m0-9v.5',17)}<span><strong>Up to 30%</strong> of each domain’s taxonomy is shown.</span></div>`;
+const intro=(l,title,body,note='')=>`<div class="intro">${mono(l)}<h1>${title}</h1><p>${body}</p>${note}</div>`;
 const listingState={};
 let filters,onlyTax;
 const norm=x=>x.toLowerCase().trim().replace(/\s+/g,' ');
@@ -3394,7 +3399,7 @@ function directory(t,id){
  onlyTax=t;
  filters=listingState[location.hash]??={query:'',area:byField(id)?id:'',type:'All'};
  const f=filters;
- return intro('Benchmark directory',t?'Taxonomies':'Domains',t?`Browse by field or search for a domain or topic.`:`Explore ${B.length} domains across ${NA} fields. The EFE team builds core domains and works with partners on joint domains.`)+
+ return intro('Benchmark directory',t?'Taxonomies':'Domains',t?`Browse by field or search for a domain or topic.`:`Explore ${B.length} domains across ${NA} fields. The EFE team builds core domains and works with partners on joint domains.`,t?taxonomyNote:'')+
  `<div class="filters">${search(t?'Search domains or topics':'Search domains, fields or tasks',f.query)}
  <select aria-label="Field" class="fsel"><option value="">All fields</option>${A.filter(a=>!t||T.some(b=>b.area===a.id)).map(a=>`<option value="${a.id}" ${a.id===f.area?'selected':''}>${esc(a.name)}</option>`).join('')}</select>
  ${t?'':`<div class="toggle">${['All','Core','Joint'].map(k=>`<button data-do="kind" aria-pressed="${k===f.type}">${k}</button>`).join('')}</div>`}</div>
@@ -3425,12 +3430,12 @@ function heading(b,t){
  return `<div class="intro domain" style="${tint(a)}"><div class="art">${art(b.area)}</div>
  ${navBack(t?'#/taxonomy':'#/domains',t?'All taxonomies':'All domains')}
  <div class="ident"><span class="code">${b.code}</span><a href="#/domains/${a.id}">${esc(a.name)}</a>${t?'':kind(b)}</div>
- <h1>${esc(b.name)}</h1>${t||b.description||b.taxonomy.length?`<p>${esc(t?b.scope:b.description||b.scope)}</p>`:''}</div>`
+ <h1>${esc(b.name)}</h1>${t||b.description||b.taxonomy.length?`<p>${esc(t?b.scope:b.description||b.scope)}</p>`:''}${t?taxonomyNote:''}</div>`
 }
 function detail(b){
  const has=!!b.scope,related=BY[relatedTaxonomy[b.slug]];
  return heading(b,false)+`<div class="duo"><section class="sample">${mono('Illustrative task')}<h2>${esc(b.example)}</h2><a href="#/how" class="link">How scoring works ${arrow}</a></section>
- <section class="sample">${mono('Taxonomy')}
+ <section class="sample">${mono('Taxonomy')}${has||related?taxonomyNote:''}
  ${has?`<h2>${b.taxonomy.length?'Topics':'Domain scope'}</h2><p>${b.taxonomy.length?b.taxonomy.slice(0,3).map(g=>esc(g.direction)).join(' · '):esc(b.scope)}</p>${btn(tlink(b),'View taxonomy','primary')}`
  :related?`<h2>Construction workflows</h2><p>Cost estimates form part of a contractor’s bid. The construction taxonomy groups the work by deliverable.</p>${btn(tlink(related),'View related taxonomy','primary')}`
  :`<h2>In development</h2><p>We’re looking for experts to help define the scope of this domain.</p>${btn('#/contribute','Get involved','secondary')}`}</section></div>

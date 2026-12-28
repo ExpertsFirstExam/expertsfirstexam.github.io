@@ -100,6 +100,10 @@ footer b{font-weight:600}
 .intro{padding:62px 0 34px;position:relative}
 .intro h1{margin:18px 0}
 .intro p{max-width:720px}
+.taxonomy-note{display:flex;align-items:flex-start;gap:7px;width:fit-content;max-width:100%;margin-top:16px;padding:8px 12px;border-radius:8px;background:var(--wash);color:var(--text);font-size:13px;line-height:1.5}
+.taxonomy-note svg{margin-top:1px;color:var(--blue)}
+.taxonomy-note span{text-wrap:balance}
+.taxonomy-note strong{font-weight:600;color:var(--blue);white-space:nowrap}
 .filters{padding:14px 0;border-block:1px solid var(--line);background:var(--paper)}
 .search,.fsel,.toggle{background:var(--card);border:1px solid var(--line);border-radius:10px;height:46px}
 .search{padding:0 14px;color:var(--muted);min-width:0;flex:1}
