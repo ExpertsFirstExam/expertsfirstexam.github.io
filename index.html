@@ -3388,6 +3388,8 @@ const listingState={};
 let filters,onlyTax;
 const norm=x=>x.toLowerCase().trim().replace(/\s+/g,' ');
 const matches=(text,q)=>norm(text).includes(norm(q));
+// Keep the previous directory term searchable after the imaging split.
+const imagingAlias=b=>['MED','MIF'].includes(b.code)?'Medical Imaging':'';
 function directory(t,id){
  onlyTax=t;
  filters=listingState[location.hash]??={query:'',area:byField(id)?id:'',type:'All'};
@@ -3400,7 +3402,7 @@ function directory(t,id){
 }
 function grid(){
  const t=onlyTax,all=t?T:B,f=filters;
- const visible=all.filter(b=>(!f.area||b.area===f.area)&&(t||f.type==='All'||f.type===(b.shared?'Joint':'Core'))&&matches([b.name,b.code,byField(b.area).name,...(t?relatedDomains(b).flatMap(x=>[x.name,x.code]):[]),t?b.scope:b.example,...(t?b.taxonomy.flatMap(g=>[g.direction,...g.categories]):[])].join(' '),f.query));
+ const visible=all.filter(b=>(!f.area||b.area===f.area)&&(t||f.type==='All'||f.type===(b.shared?'Joint':'Core'))&&matches([b.name,b.code,imagingAlias(b),byField(b.area).name,...(t?relatedDomains(b).flatMap(x=>[x.name,x.code]):[]),t?b.scope:b.example,...(t?b.taxonomy.flatMap(g=>[g.direction,...g.categories]):[])].join(' '),f.query));
  return `<div class="result">${t?`${visible.length} ${visible.length===1?'taxonomy':'taxonomies'}`:`${visible.length} of ${all.length} domains`} ${f.area||f.type!=='All'||f.query?'<button data-do="reset" class="link">Clear filters</button>':''}</div>`+
  (visible.length?A.map(a=>{
  const bs=visible.filter(b=>b.area===a.id);
